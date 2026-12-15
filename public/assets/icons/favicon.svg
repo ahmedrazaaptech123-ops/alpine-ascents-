@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Alpine Ascents mountain mark">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061421"/>
+      <stop offset="1" stop-color="#0d3146"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4dd9f5"/>
+      <stop offset="1" stop-color="#ffae62"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+  <circle cx="47" cy="17" r="5" fill="#ffae62" opacity=".9"/>
+  <path d="M7 50 20 29l7 9 10-17 20 29H7Z" fill="url(#ridge)" opacity=".95"/>
+  <path d="m20 29 7 9 4-7 6 7 4-7 6 12" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round" opacity=".7"/>
+</svg>

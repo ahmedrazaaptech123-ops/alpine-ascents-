@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061421">
+<title>Climbing Guide | Alpine Ascents</title>
+<meta name="description" content="Learn the six expedition phases, essential climbing steps, core techniques, climbing styles, shelter options, the expedition gear checklist and beginner FAQs.">
+<meta name="author" content="Alpine Ascents">
+<link rel="canonical" href="https://alpine-ascents-project.netlify.app/pages/guide.html">
+<meta property="og:url" content="https://alpine-ascents-project.netlify.app/pages/guide.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alpine Ascents">
+<meta property="og:title" content="Climbing Guide | Alpine Ascents">
+<meta property="og:description" content="Learn the six expedition phases, essential climbing steps, core techniques, climbing styles, shelter options, the expedition gear checklist and beginner FAQs.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="../css/components.css" rel="stylesheet">
+<link href="../css/animations.css" rel="stylesheet">
+<link href="../css/responsive.css" rel="stylesheet">
+
+</head>
+
+<body data-page="guide" class="page-guide">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+<!-- ===== PREMIUM QUICK ACCESS SIDEBAR ===== -->
+<button id="premiumSideToggle" class="aa-side-toggle" type="button" aria-label="Open quick navigation" aria-expanded="false">
+ <svg class="aa-ring" viewBox="0 0 60 60" aria-hidden="true"><circle class="aa-ring-bg" cx="30" cy="30" r="27"/><circle class="aa-ring-fg" id="aaRing" cx="30" cy="30" r="27"/></svg>
+ <span class="aa-burger" aria-hidden="true"><i></i><i></i><i></i></span>
+ <span class="aa-toggle-label">EXPLORE</span>
+</button>
+<div id="premiumSideBackdrop" class="aa-side-backdrop"></div>
+<aside id="premiumQuickSidebar" class="aa-side" aria-hidden="true" aria-label="Quick navigation">
+ <div class="aa-side-glow" aria-hidden="true"></div>
+ <div class="aa-side-head">
+  <div class="aa-logo"><span>AA</span></div>
+  <div class="aa-head-tx"><small>ALPINE ASCENTS</small><h3>Explore Portal</h3></div>
+  <button id="premiumSideClose" class="aa-side-close" type="button" aria-label="Close navigation"><i class="bi bi-x-lg"></i></button>
+ </div>
+ <div class="aa-now">
+  <div class="aa-now-top"><span><i class="bi bi-broadcast"></i> YOU ARE HERE</span><b id="aaNowPct">0%</b></div>
+  <strong id="aaNowName">Field Guide</strong>
+  <div class="aa-now-bar"><span id="aaNowBar"></span></div>
+ </div>
+ <nav class="aa-side-nav">
+  <div class="aa-group">MAIN EXPERIENCE</div>
+  <a href="../index.html" data-page="home" style="--i:0"><span class="aa-n">01</span><span class="aa-ic"><i class="bi bi-house"></i></span><span class="aa-t">Home</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="about.html" data-page="about" style="--i:1"><span class="aa-n">02</span><span class="aa-ic"><i class="bi bi-info-circle"></i></span><span class="aa-t">About</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="guide.html" data-page="guide" style="--i:2" class="is-current" aria-current="page"><span class="aa-n">03</span><span class="aa-ic"><i class="bi bi-journal-richtext"></i></span><span class="aa-t">Guide</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="safety.html" data-page="safety" style="--i:3"><span class="aa-n">04</span><span class="aa-ic"><i class="bi bi-shield-check"></i></span><span class="aa-t">Safety</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="records.html" data-page="records" style="--i:4"><span class="aa-n">05</span><span class="aa-ic"><i class="bi bi-trophy"></i></span><span class="aa-t">Records</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="clubs.html" data-page="clubs" style="--i:5"><span class="aa-n">06</span><span class="aa-ic"><i class="bi bi-people"></i></span><span class="aa-t">Clubs</span><i class="bi bi-arrow-right aa-go"></i></a>
+  <div class="aa-group">FIELD DESK</div>
+  <a href="gallery.html" data-page="gallery" style="--i:6"><span class="aa-n">07</span><span class="aa-ic"><i class="bi bi-images"></i></span><span class="aa-t">Gallery</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="news.html" data-page="news" style="--i:7"><span class="aa-n">08</span><span class="aa-ic"><i class="bi bi-newspaper"></i></span><span class="aa-t">News</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="weather.html" data-page="weather" style="--i:8"><span class="aa-n">09</span><span class="aa-ic"><i class="bi bi-cloud-sun"></i></span><span class="aa-t">Weather</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="tools.html" data-page="tools" style="--i:9"><span class="aa-n">10</span><span class="aa-ic"><i class="bi bi-compass"></i></span><span class="aa-t">Tools</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="contact.html" data-page="contact" style="--i:10"><span class="aa-n">11</span><span class="aa-ic"><i class="bi bi-envelope"></i></span><span class="aa-t">Contact</span><i class="bi bi-arrow-right aa-go"></i></a>
+ </nav>
+ <div class="aa-side-actions">
+  <button type="button" id="aaSideSlideshow"><i class="bi bi-play-circle"></i> Slideshow</button>
+  <button type="button" id="aaSideTop"><i class="bi bi-arrow-up-circle"></i> Back to Top</button>
+ </div>
+ <div class="aa-side-foot"><i class="bi bi-compass"></i><span>EXPLORE WITH RESPECT</span></div>
+</aside>
+
+<!-- TOP NEON SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- ===== CINEMATIC PRELOADER ===== -->
+<div id="preloader">
+ <div class="loader-content">
+  <svg class="loader-svg" viewBox="0 0 220 110" aria-hidden="true">
+   <path class="ridge-path" d="M10 95 L58 38 L88 68 L132 16 L176 62 L195 45 L212 95" />
+   <path class="ridge-sub" d="M42 95 L88 55 L118 76 L152 44 L192 95" />
+  </svg>
+  <div class="loader-name">ALPINE ASCENTS</div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+  <div class="loader-bar"><span id="loaderBarFill"></span></div>
+  <small class="text-secondary" style="letter-spacing:2px;font-size:10px;">INITIALIZING SUMMIT TELEMETRY</small>
+ </div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+ <div class="container">
+  <a class="navbar-brand" href="../index.html">
+   <i class="bi bi-mountain"></i>
+   ALPINE <span class="text-blue">ASCENTS.</span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+   <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="mainNav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+    <li class="nav-item"><a class="nav-link active" href="guide.html" aria-current="page">GUIDE</a></li>
+    <li class="nav-item"><a class="nav-link" href="safety.html">SAFETY</a></li>
+    <li class="nav-item"><a class="nav-link" href="records.html">RECORDS</a></li>
+    <li class="nav-item"><a class="nav-link" href="clubs.html">CLUBS</a></li>
+    <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+    <li class="nav-item"><a class="nav-link" href="weather.html">WEATHER</a></li>
+    <li class="nav-item"><a class="nav-link" href="tools.html">TOOLS</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<div class="portal-strip"><div class="container d-flex flex-wrap justify-content-between gap-2"><span><i class="portal-dot"></i> ALPINE ASCENTS · EXPEDITION PORTAL</span><span><i class="bi bi-clock-history me-1"></i><span id="portalClock">LOCAL TIME INITIALIZING</span></span><span><i class="bi bi-globe2 me-1"></i><span id="portalLocation">GLOBAL MOUNTAIN EXPLORER</span></span></div></div>
+
+<main id="mainContent">
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=2000&q=85')">
+ <div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+   <a href="../index.html">HOME</a><span>/</span><span>Guide</span>
+  </nav>
+  <div class="page-kicker">CLIMBING GUIDE</div>
+  <h1 class="page-title">Climb With <em>Knowledge.</em></h1>
+  <p class="page-lead">A practical introduction to expedition preparation, core climbing techniques, climbing styles, shelter and the equipment that supports a safe mountain journey. Educational content only — always learn with qualified instructors and guides.</p>
+  <div class="hero-chips">
+   <span class="hero-chip"><i class="bi bi-signpost-2"></i>SIX EXPEDITION PHASES</span>
+   <span class="hero-chip"><i class="bi bi-tools"></i>CORE TECHNIQUES</span>
+   <span class="hero-chip"><i class="bi bi-backpack"></i>GEAR CHECKLIST</span>
+  </div>
+ </div>
+</section>
+
+<div class="aa-jump-strip">
+ <a href="#phases"><i class="bi bi-signpost-2"></i> PHASES</a>
+ <a href="#techniques"><i class="bi bi-tools"></i> TECHNIQUES</a>
+ <a href="#styles"><i class="bi bi-diagram-3"></i> STYLES</a>
+ <a href="#shelter"><i class="bi bi-house"></i> SHELTER</a>
+ <a href="#gear"><i class="bi bi-backpack"></i> GEAR</a>
+ <a href="#faq"><i class="bi bi-question-circle"></i> FAQ</a>
+</div>
+
+<section class="aa-section" id="phases">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-signpost-2"></i> THE EXPEDITION ARC</span>
+   <h2 class="section-title">Six Phases of a <span class="gradient-text">Mountain Journey.</span></h2>
+   <p class="section-subtitle">Every expedition moves through the same broad rhythm. The details change with the mountain, the season and the team — the sequence of preparation does not.</p>
+  </div>
+  <div class="phase-grid">
+   <article class="phase-card reveal">
+    <span class="phase-index">01</span>
+    <h3>Training</h3>
+    <p>Build aerobic endurance, leg strength and load tolerance before travel. Practise with the boots and pack you intend to use, and arrive rested rather than exhausted.</p>
+    <div class="phase-foot"><span>AEROBIC BASE</span><span>LOAD CARRY</span></div>
+   </article>
+   <article class="phase-card reveal">
+    <span class="phase-index">02</span>
+    <h3>Gear &amp; Logistics</h3>
+    <p>Check every item, repair what is worn and confirm permits, transport, insurance and communication plans. Share an itinerary with someone trusted at home.</p>
+    <div class="phase-foot"><span>EQUIPMENT</span><span>PERMITS</span></div>
+   </article>
+   <article class="phase-card reveal">
+    <span class="phase-index">03</span>
+    <h3>Base Camp</h3>
+    <p>Establish a safe camp, organise food and fuel, review weather and route information, and agree on roles, communication and emergency procedures.</p>
+    <div class="phase-foot"><span>CAMP CRAFT</span><span>BRIEFING</span></div>
+   </article>
+   <article class="phase-card reveal">
+    <span class="phase-index">04</span>
+    <h3>Acclimatize</h3>
+    <p>Climb high and sleep low where the terrain allows. Progress gradually, take rest days and treat any worsening altitude symptom as a reason to stop ascending.</p>
+    <div class="phase-foot"><span>ADAPTATION</span><span>REST DAYS</span></div>
+   </article>
+   <article class="phase-card reveal">
+    <span class="phase-index">05</span>
+    <h3>Summit Push</h3>
+    <p>Start with a clear turnaround time, monitor conditions continuously and keep the team together. The summit is optional; a safe return is not.</p>
+    <div class="phase-foot"><span>WINDOW</span><span>TURNAROUND</span></div>
+   </article>
+   <article class="phase-card reveal">
+    <span class="phase-index">06</span>
+    <h3>Descent</h3>
+    <p>Stay focused on the way down. Most incidents happen after the high point, when fatigue and complacency set in. Descend deliberately, rehydrate and check each other.</p>
+    <div class="phase-foot"><span>FOCUS</span><span>RECOVERY</span></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint" id="steps">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-list-check"></i> ESSENTIAL CLIMBING STEPS</span>
+   <h2 class="section-title">The Work Behind <span class="gradient-text">the Summit.</span></h2>
+   <p class="section-subtitle">Good expeditions are built from unglamorous habits: conditioning, equipment checks, navigation, pacing and decision-making.</p>
+  </div>
+  <div class="protocol-grid">
+   <div class="protocol-card reveal"><i class="bi bi-heart-pulse"></i><h4>Physical Conditioning</h4><p>Build endurance gradually with hills, stairs and longer days carrying a pack. Strength work protects knees and ankles on uneven ground.</p></div>
+   <div class="protocol-card reveal"><i class="bi bi-backpack"></i><h4>Equipment Checks</h4><p>Inspect harnesses, ropes, crampons and layers before departure. Know how each item works before conditions demand it.</p></div>
+   <div class="protocol-card reveal"><i class="bi bi-compass"></i><h4>Navigation Awareness</h4><p>Carry a map, compass and charged device. Understand the route, escape options and how terrain looks in poor visibility.</p></div>
+   <div class="protocol-card reveal"><i class="bi bi-speedometer2"></i><h4>Pacing &amp; Energy</h4><p>Start conservatively, eat and drink on a schedule, and protect the energy needed for the descent. Slow is often faster over a long day.</p></div>
+   <div class="protocol-card reveal"><i class="bi bi-cloud-sun"></i><h4>Weather Interpretation</h4><p>Read the forecast before and during the climb. Watch cloud, wind and temperature trends, and respect official warnings.</p></div>
+   <div class="protocol-card reveal"><i class="bi bi-people"></i><h4>Team Communication</h4><p>Agree on hand signals, check-in points and turnaround times. Say something early if you feel unwell, cold or unsure.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section" id="techniques">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-tools"></i> CORE TECHNIQUES</span>
+   <h2 class="section-title">Skills That Keep <span class="gradient-text">Teams Moving.</span></h2>
+   <p class="section-subtitle">Select a topic to explore the fundamentals. These summaries are an introduction, not a replacement for hands-on instruction and supervised practice.</p>
+  </div>
+  <div class="reveal" data-aa-tabs>
+   <div class="aa-tabbar" role="tablist" aria-label="Core climbing techniques">
+    <button type="button" class="aa-tab active" data-aa-tab="rope" role="tab" aria-selected="true">ROPE &amp; BELAY</button>
+    <button type="button" class="aa-tab" data-aa-tab="axe" role="tab" aria-selected="false">ICE AXE &amp; CRAMPONS</button>
+    <button type="button" class="aa-tab" data-aa-tab="glacier" role="tab" aria-selected="false">GLACIER TRAVEL</button>
+    <button type="button" class="aa-tab" data-aa-tab="rock" role="tab" aria-selected="false">ROCK &amp; MIXED</button>
+   </div>
+
+   <div class="aa-tab-panel active" data-aa-panel="rope">
+    <div class="technique-panel">
+     <div class="technique-visual" style="background-image:url('https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1200&q=85')"><span class="technique-badge">ROPE SYSTEMS · TEAM SAFETY</span></div>
+     <div class="technique-copy">
+      <h3>Rope &amp; Belay</h3>
+      <p>A rope connects a team and creates options when the ground becomes exposed. Sound rope work begins with simple, well-rehearsed systems and an understanding of when a belay is truly needed.</p>
+      <ul class="technique-list">
+       <li><i class="bi bi-check2"></i><span>Learn the harness, knots and belay device on the ground before using them on terrain.</span></li>
+       <li><i class="bi bi-check2"></i><span>Keep the rope managed and communication clear between climber and belayer.</span></li>
+       <li><i class="bi bi-check2"></i><span>Practise with a qualified instructor and understand the limits of each system.</span></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+
+   <div class="aa-tab-panel" data-aa-panel="axe">
+    <div class="technique-panel">
+     <div class="technique-visual" style="background-image:url('https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1200&q=85')"><span class="technique-badge">SNOW &amp; ICE · TOOL CRAFT</span></div>
+     <div class="technique-copy">
+      <h3>Ice Axe &amp; Crampons</h3>
+      <p>On snow and ice, the axe and crampons are extensions of balance rather than instruments of force. Efficient movement comes from deliberate footwork and a relaxed, upright stance.</p>
+      <ul class="technique-list">
+       <li><i class="bi bi-check2"></i><span>Learn self-arrest and basic axe positions on a safe snow slope with an instructor.</span></li>
+       <li><i class="bi bi-check2"></i><span>Keep crampon points engaged and avoid dragging clothing or rope near sharp steel.</span></li>
+       <li><i class="bi bi-check2"></i><span>Check bindings and fit before every use; carry a repair kit and know how to use it.</span></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+
+   <div class="aa-tab-panel" data-aa-panel="glacier">
+    <div class="technique-panel">
+     <div class="technique-visual" style="background-image:url('https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1200&q=85')"><span class="technique-badge">GLACIERS · ROUTE JUDGEMENT</span></div>
+     <div class="technique-copy">
+      <h3>Glacier Travel</h3>
+      <p>Glaciers are beautiful and dynamic. Safe travel depends on route knowledge, roped travel where appropriate, crevasse rescue skills and a healthy respect for changing snow bridges.</p>
+      <ul class="technique-list">
+       <li><i class="bi bi-check2"></i><span>Travel with people who know the glacier and carry the equipment needed for rescue.</span></li>
+       <li><i class="bi bi-check2"></i><span>Keep rope spacing consistent and watch for weak snow bridges, melt streams and debris.</span></li>
+       <li><i class="bi bi-check2"></i><span>Practise crevasse rescue before the expedition, not during it.</span></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+
+   <div class="aa-tab-panel" data-aa-panel="rock">
+    <div class="technique-panel">
+     <div class="technique-visual" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=85')"><span class="technique-badge">ROCK &amp; MIXED · MOVEMENT</span></div>
+     <div class="technique-copy">
+      <h3>Rock &amp; Mixed Climbing</h3>
+      <p>Rock and mixed terrain ask for precise footwork, balance and economical movement. Protection and belay decisions should match the difficulty and the consequences of a fall.</p>
+      <ul class="technique-list">
+       <li><i class="bi bi-check2"></i><span>Develop movement skills on supervised rock routes before combining them with altitude and ice.</span></li>
+       <li><i class="bi bi-check2"></i><span>Understand protection placement, anchor quality and the limits of your experience.</span></li>
+       <li><i class="bi bi-check2"></i><span>Keep helmets on and communicate clearly when climbing near other teams.</span></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint" id="styles">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-diagram-3"></i> CLIMBING STYLES</span>
+   <h2 class="section-title">Different Mountains, <span class="gradient-text">Different Approaches.</span></h2>
+   <p class="section-subtitle">Climbing style describes how a team travels, carries equipment and engages with the mountain. Most expeditions combine several styles.</p>
+  </div>
+  <div class="style-grid">
+   <div class="style-card reveal"><i class="bi bi-lightning-charge"></i><h4>Alpine Style</h4><p>A lightweight, self-sufficient approach with minimal equipment and few fixed camps. Fast and elegant, but demanding.</p></div>
+   <div class="style-card reveal"><i class="bi bi-signpost-split"></i><h4>Expedition Style</h4><p>Fixed camps, stocked supplies and a longer acclimatisation rhythm. Common on very high peaks and remote ranges.</p></div>
+   <div class="style-card reveal"><i class="bi bi-snow"></i><h4>Ice Climbing</h4><p>Movement on frozen waterfalls, couloirs and glacier ice using tools, crampons and careful protection.</p></div>
+   <div class="style-card reveal"><i class="bi bi-bounding-box"></i><h4>Rock Climbing</h4><p>Technical movement on rock, from short crags to long alpine faces, with protection and belay systems.</p></div>
+   <div class="style-card reveal"><i class="bi bi-flag"></i><h4>Trekking Peaks</h4><p>Accessible high points approached through trekking and basic snow travel. A common first step into mountaineering.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section" id="shelter">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-house"></i> SHELTER OPTIONS</span>
+   <h2 class="section-title">A Place to Rest <span class="gradient-text">Above the Valley.</span></h2>
+   <p class="section-subtitle">Shelter is part of the safety system. The right option depends on altitude, weather, route length and the local environment.</p>
+  </div>
+  <div class="shelter-grid">
+   <article class="aa-panel reveal">
+    <span class="aa-icon"><i class="bi bi-house-door"></i></span>
+    <span class="aa-label mt-3 d-block">HUTS &amp; REFUGES</span>
+    <h3>Mountain Huts</h3>
+    <p>Staffed or unstaffed buildings provide reliable shelter in many alpine regions. Check opening dates, booking rules, fuel and water arrangements before relying on one.</p>
+   </article>
+   <article class="aa-panel reveal">
+    <span class="aa-icon"><i class="bi bi-triangle"></i></span>
+    <span class="aa-label mt-3 d-block">TENTS &amp; BIVOUACS</span>
+    <h3>Expedition Tents</h3>
+    <p>A strong, well-pitched tent protects the team from wind and snow. Site selection, ventilation and secure anchors matter as much as the tent itself.</p>
+   </article>
+   <article class="aa-panel reveal">
+    <span class="aa-icon"><i class="bi bi-snow2"></i></span>
+    <span class="aa-label mt-3 d-block">EMERGENCY SHELTER</span>
+    <h3>Snow Shelters</h3>
+    <p>Snow caves and walls can provide emergency protection for trained teams. They require knowledge, time and suitable snow conditions — never a first-choice plan without practice.</p>
+   </article>
+  </div>
+  <div class="aa-inline-note mt-4 reveal"><i class="bi bi-info-circle"></i><span><strong>Plan for the shelter you may need, not only the one you expect.</strong> Carry the equipment and knowledge required to survive an unexpected night out, and tell someone your itinerary.</span></div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint" id="gear">
+ <div class="container">
+  <div class="row g-5 align-items-start">
+   <div class="col-lg-5 reveal">
+    <span class="aa-eyebrow"><i class="bi bi-backpack"></i> EXPEDITION GEAR CHECKLIST</span>
+    <h2 class="section-title">Check It Before <span class="gradient-text">You Carry It.</span></h2>
+    <p class="aa-muted" style="font-size:13px;line-height:2">Use this checklist as a starting point for a general mountain kit. Your final list must match the route, season, altitude and guidance from qualified professionals.</p>
+    <div class="aa-inline-note mt-4"><i class="bi bi-shield-check"></i><span><strong>Inspect, fit and practise.</strong> New equipment should be tested before departure, not opened for the first time on the mountain.</span></div>
+    <a href="safety.html#essentials" class="aa-link mt-4">SEE THE TEN ESSENTIALS <i class="bi bi-arrow-right"></i></a>
+   </div>
+   <div class="col-lg-7 reveal">
+    <div class="aa-panel aa-no-hover js-checklist-scope">
+     <div class="checklist-readout"><span>GEAR READINESS</span><strong data-checklist-count>0 / 14</strong></div>
+     <div class="checklist-progress"><span data-checklist-progress></span></div>
+     <div class="aa-checklist js-checklist" data-store-key="aa-guide-gear">
+      <label class="aa-check"><input type="checkbox"><span>Insulated layers and weatherproof shell</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Mountaineering boots and spare laces</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Crampons checked for fit and sharpness</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Ice axe and helmet</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Harness, rope and belay device</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Head torch with spare batteries</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Map, compass and charged navigation device</span></label>
+      <label class="aa-check"><input type="checkbox"><span>First-aid kit and personal medication</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Emergency shelter and survival bag</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Water, purification and high-energy food</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Sunglasses, goggles and high-factor sunscreen</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Repair kit and multi-tool</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Communication device and emergency contacts</span></label>
+      <label class="aa-check"><input type="checkbox"><span>Insulated sleeping system and shelter</span></label>
+     </div>
+     <div class="d-flex justify-content-between align-items-center gap-3 mt-3 flex-wrap">
+      <span class="aa-muted" style="font-size:9px">Progress is saved in this browser only.</span>
+      <button type="button" class="btn-outline" data-checklist-reset style="padding:8px 13px;font-size:9px">RESET CHECKLIST</button>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section" id="faq">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-question-circle"></i> FREQUENTLY ASKED QUESTIONS</span>
+   <h2 class="section-title">Start With <span class="gradient-text">Better Questions.</span></h2>
+   <p class="section-subtitle">Plain-language answers for beginners. For route-specific decisions, speak with a qualified guide or local mountain authority.</p>
+  </div>
+  <div class="row justify-content-center">
+   <div class="col-lg-9 reveal">
+    <div class="accordion aa-accordion" id="guideFaq">
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq1" aria-expanded="true" aria-controls="guideFaq1">Do I need experience before my first mountain?</button></h2>
+      <div id="guideFaq1" class="accordion-collapse collapse show" data-bs-parent="#guideFaq"><div class="accordion-body">Not necessarily for a guided trekking peak, but you do need preparation. Build walking fitness, learn basic equipment use and choose an objective that matches your experience. Tell the guide or organiser honestly what you have done before.</div></div>
+     </div>
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq2" aria-expanded="false" aria-controls="guideFaq2">How long does acclimatisation take?</button></h2>
+      <div id="guideFaq2" class="accordion-collapse collapse" data-bs-parent="#guideFaq"><div class="accordion-body">There is no single schedule. Adaptation varies between people and with altitude, ascent rate and previous exposure. Conservative programmes use gradual ascent, rest days and a flexible plan. Any worsening altitude symptom should pause the ascent.</div></div>
+     </div>
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq3" aria-expanded="false" aria-controls="guideFaq3">Can I climb Everest as a beginner?</button></h2>
+      <div id="guideFaq3" class="accordion-collapse collapse" data-bs-parent="#guideFaq"><div class="accordion-body">Everest is a serious high-altitude expedition. It demands prior mountaineering experience, excellent fitness, time, resources and a reputable team. A more realistic progression starts with trekking peaks and progressively harder snow and glacier routes.</div></div>
+     </div>
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq4" aria-expanded="false" aria-controls="guideFaq4">What is the most important piece of gear?</button></h2>
+      <div id="guideFaq4" class="accordion-collapse collapse" data-bs-parent="#guideFaq"><div class="accordion-body">There is no single answer, but boots that fit and layers that manage moisture are a good place to start. More important than any item is knowing how to use your equipment and carrying the essentials for an unexpected night out.</div></div>
+     </div>
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq5" aria-expanded="false" aria-controls="guideFaq5">How do I choose a guide or club?</button></h2>
+      <div id="guideFaq5" class="accordion-collapse collapse" data-bs-parent="#guideFaq"><div class="accordion-body">Look for recognised qualifications, transparent safety practices, appropriate insurance and a team that matches your goals. Ask about guide-to-client ratios, emergency plans and how decisions are made when conditions change.</div></div>
+     </div>
+     <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq6" aria-expanded="false" aria-controls="guideFaq6">What should I do if the weather turns?</button></h2>
+      <div id="guideFaq6" class="accordion-collapse collapse" data-bs-parent="#guideFaq"><div class="accordion-body">Follow the team's plan, put on protective layers early, stay together and move toward safety rather than the summit. Turnaround times exist to protect the descent. If visibility or wind deteriorates, stop ascending and reassess with the guide.</div></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint">
+ <div class="container">
+  <div class="aa-cta reveal">
+   <span class="aa-eyebrow"><i class="bi bi-shield-check"></i> SAFETY COMES FIRST</span>
+   <h2>Read the Mountain Before You Climb It.</h2>
+   <p>Skills and equipment only work alongside judgement. Continue to the safety guidelines for hazards, altitude illness, the Ten Essentials and emergency planning.</p>
+   <div class="d-flex flex-wrap justify-content-center gap-3">
+    <a href="safety.html" class="btn btn-main magnetic-item">OPEN SAFETY GUIDELINES <i class="bi bi-arrow-right ms-2"></i></a>
+    <a href="tools.html" class="btn-outline magnetic-item"><i class="bi bi-sliders"></i> TRY THE FIELD TOOLS</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-5">
+    <div class="footer-logo mb-3"><i class="bi bi-mountain text-info"></i> ALPINE <span class="text-blue">ASCENTS.</span></div>
+    <p class="footer-text">Discover the world of mountaineering through education, mountain history, exploration and environmental awareness. Explore responsibly. Learn continuously. Respect nature.</p>
+    <div class="mt-4">
+     <a href="../index.html" class="social-link magnetic-item" aria-label="Home"><i class="bi bi-house"></i></a>
+     <a href="gallery.html" class="social-link magnetic-item" aria-label="Gallery"><i class="bi bi-images"></i></a>
+     <a href="news.html" class="social-link magnetic-item" aria-label="News"><i class="bi bi-newspaper"></i></a>
+     <a href="contact.html" class="social-link magnetic-item" aria-label="Contact"><i class="bi bi-envelope"></i></a>
+    </div>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">EXPLORE</h5>
+    <a href="../index.html" class="footer-link">Home</a>
+    <a href="about.html" class="footer-link">About</a>
+    <a href="guide.html" class="footer-link">Field Guide</a>
+    <a href="safety.html" class="footer-link">Safety</a>
+    <a href="records.html" class="footer-link">Records</a>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">FIELD DESK</h5>
+    <a href="clubs.html" class="footer-link">Clubs</a>
+    <a href="gallery.html" class="footer-link">Gallery</a>
+    <a href="news.html" class="footer-link">News</a>
+    <a href="weather.html" class="footer-link">Weather</a>
+    <a href="tools.html" class="footer-link">Tools</a>
+   </div>
+   <div class="col-lg-3">
+    <h5 class="footer-heading">OUR MISSION</h5>
+    <p class="footer-text">Education first. Preparation always. Protect the mountains for the people and wildlife who call them home.</p>
+    <a href="contact.html" class="btn btn-main magnetic-item mt-2">CONTACT US <i class="bi bi-arrow-right ms-2"></i></a>
+   </div>
+  </div>
+  <hr class="border-secondary mt-5">
+  <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+   <p class="footer-text mb-0">© <span class="current-year">2026</span> Alpine Ascents. All rights reserved.</p>
+   <p class="footer-text mb-0">EDUCATIONAL MOUNTAIN EXPLORATION · <a class="footer-link" href="about.html">ABOUT THIS PROJECT</a></p>
+  </div>
+ </div>
+</footer>
+
+<div class="ticker">
+ <div class="ticker-track">
+  <span id="tickerText">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>EXPLORE RESPONSIBLY • PROTECT MOUNTAINS</span>
+  <span id="tickerText2">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>DISCOVER NATURE • RESPECT THE ENVIRONMENT</span>
+ </div>
+</div>
+
+<!-- ===== FLOATING MOUNTAIN ASSISTANT ===== -->
+<div class="aa-assistant" id="aaAssistantWidget" data-assistant>
+ <div class="aa-assistant-panel" id="aaAssistantPanel" data-aa-panel role="dialog" aria-label="Mountain assistant" aria-hidden="true">
+  <div class="aa-assistant-glow" aria-hidden="true"></div>
+  <div class="aa-assistant-head">
+   <div class="d-flex align-items-center gap-2">
+    <span class="aa-assistant-orb"><i class="bi bi-robot"></i><span class="aa-assistant-online" data-aa-mode-dot></span></span>
+    <div>
+     <strong class="d-block">Mountain Assistant</strong>
+     <small class="aa-assistant-mode" data-aa-mode>AI READY · ASK ME</small>
+    </div>
+   </div>
+   <button type="button" class="aa-assistant-close" data-aa-close aria-label="Close assistant"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="aa-assistant-log" data-aa-log aria-live="polite" aria-relevant="additions text">
+   <div class="assistant-msg bot"><p>Hi! Ask me about mountains, safety, destinations or where to start.</p></div>
+  </div>
+  <div class="aa-assistant-suggest">
+   <span class="aa-assistant-label"><i class="bi bi-lightning-charge"></i> TRY ASKING</span>
+   <div class="assistant-suggestions aa-assistant-chips">
+    <button type="button" class="assistant-chip" data-ai-question="What should I pack for a first trek?"><i class="bi bi-bag"></i> What should I pack?</button>
+    <button type="button" class="assistant-chip" data-ai-question="Which mountain is best for beginners?"><i class="bi bi-mountain"></i> Beginner peaks</button>
+    <button type="button" class="assistant-chip" data-ai-question="Tell me about Everest"><i class="bi bi-flag"></i> About Everest</button>
+    <button type="button" class="assistant-chip" data-ai-question="How do I travel responsibly?"><i class="bi bi-globe2"></i> Responsible travel</button>
+   </div>
+  </div>
+  <form class="assistant-input-row aa-assistant-input" data-aa-form>
+   <input type="text" class="form-control" data-aa-input maxlength="240" autocomplete="off" placeholder="Ask a mountain question..." aria-label="Ask the mountain assistant">
+   <button type="button" class="btn btn-main" data-aa-send aria-label="Send" title="Send"><i class="bi bi-send"></i></button>
+   <button type="button" class="btn-outline" data-aa-mic aria-label="Speak your question" title="Speak your question"><i class="bi bi-mic"></i></button>
+   <button type="button" class="btn-outline" data-aa-speak aria-label="Read the last answer" title="Read the last answer"><i class="bi bi-volume-up"></i></button>
+   <button type="button" class="btn-outline" data-aa-reset aria-label="Reset chat" title="Reset chat"><i class="bi bi-arrow-counterclockwise"></i></button>
+  </form>
+  <div class="aa-assistant-foot">
+   <p class="aa-assistant-status" data-aa-status aria-live="polite">Educational assistant only — not professional, medical or safety advice.</p>
+   <span class="aa-assistant-hint"><kbd>↵</kbd> SEND</span>
+  </div>
+ </div>
+ <button type="button" class="aa-assistant-fab" data-aa-toggle aria-label="Open mountain assistant" aria-expanded="false" aria-controls="aaAssistantPanel">
+  <i class="bi bi-robot aa-fab-open"></i><i class="bi bi-x-lg aa-fab-close"></i>
+  <span class="aa-assistant-fab-label aa-fab-label-open">ASK AI</span><span class="aa-assistant-fab-label aa-fab-label-close">CLOSE</span>
+ </button>
+ <span class="aa-assistant-tip" aria-hidden="true">Your mountain desk · ask me anything</span>
+</div>
+
+<a href="../index.html" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/assistant.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+</body>
+</html>

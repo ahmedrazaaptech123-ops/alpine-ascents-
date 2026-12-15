@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061421">
+<title>About Alpine Ascents | Mountain Education & Exploration</title>
+<meta name="description" content="Learn about Alpine Ascents, the history of mountaineering, the platform mission and vision, and explore mountain regions through an interactive country guide.">
+<meta name="author" content="Alpine Ascents">
+<link rel="canonical" href="https://alpine-ascents-project.netlify.app/pages/about.html">
+<meta property="og:url" content="https://alpine-ascents-project.netlify.app/pages/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alpine Ascents">
+<meta property="og:title" content="About Alpine Ascents | Mountain Education & Exploration">
+<meta property="og:description" content="Learn about Alpine Ascents, the history of mountaineering, the platform mission and vision, and explore mountain regions through an interactive country guide.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="../css/components.css" rel="stylesheet">
+<link href="../css/animations.css" rel="stylesheet">
+<link href="../css/responsive.css" rel="stylesheet">
+
+</head>
+
+<body data-page="about" class="page-about">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+<!-- ===== PREMIUM QUICK ACCESS SIDEBAR ===== -->
+<button id="premiumSideToggle" class="aa-side-toggle" type="button" aria-label="Open quick navigation" aria-expanded="false">
+ <svg class="aa-ring" viewBox="0 0 60 60" aria-hidden="true"><circle class="aa-ring-bg" cx="30" cy="30" r="27"/><circle class="aa-ring-fg" id="aaRing" cx="30" cy="30" r="27"/></svg>
+ <span class="aa-burger" aria-hidden="true"><i></i><i></i><i></i></span>
+ <span class="aa-toggle-label">EXPLORE</span>
+</button>
+<div id="premiumSideBackdrop" class="aa-side-backdrop"></div>
+<aside id="premiumQuickSidebar" class="aa-side" aria-hidden="true" aria-label="Quick navigation">
+ <div class="aa-side-glow" aria-hidden="true"></div>
+ <div class="aa-side-head">
+  <div class="aa-logo"><span>AA</span></div>
+  <div class="aa-head-tx"><small>ALPINE ASCENTS</small><h3>Explore Portal</h3></div>
+  <button id="premiumSideClose" class="aa-side-close" type="button" aria-label="Close navigation"><i class="bi bi-x-lg"></i></button>
+ </div>
+ <div class="aa-now">
+  <div class="aa-now-top"><span><i class="bi bi-broadcast"></i> YOU ARE HERE</span><b id="aaNowPct">0%</b></div>
+  <strong id="aaNowName">About</strong>
+  <div class="aa-now-bar"><span id="aaNowBar"></span></div>
+ </div>
+ <nav class="aa-side-nav">
+  <div class="aa-group">MAIN EXPERIENCE</div>
+  <a href="../index.html" data-page="home" style="--i:0"><span class="aa-n">01</span><span class="aa-ic"><i class="bi bi-house"></i></span><span class="aa-t">Home</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="about.html" data-page="about" style="--i:1" class="is-current" aria-current="page"><span class="aa-n">02</span><span class="aa-ic"><i class="bi bi-info-circle"></i></span><span class="aa-t">About</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="guide.html" data-page="guide" style="--i:2"><span class="aa-n">03</span><span class="aa-ic"><i class="bi bi-journal-richtext"></i></span><span class="aa-t">Guide</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="safety.html" data-page="safety" style="--i:3"><span class="aa-n">04</span><span class="aa-ic"><i class="bi bi-shield-check"></i></span><span class="aa-t">Safety</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="records.html" data-page="records" style="--i:4"><span class="aa-n">05</span><span class="aa-ic"><i class="bi bi-trophy"></i></span><span class="aa-t">Records</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="clubs.html" data-page="clubs" style="--i:5"><span class="aa-n">06</span><span class="aa-ic"><i class="bi bi-people"></i></span><span class="aa-t">Clubs</span><i class="bi bi-arrow-right aa-go"></i></a>
+  <div class="aa-group">FIELD DESK</div>
+  <a href="gallery.html" data-page="gallery" style="--i:6"><span class="aa-n">07</span><span class="aa-ic"><i class="bi bi-images"></i></span><span class="aa-t">Gallery</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="news.html" data-page="news" style="--i:7"><span class="aa-n">08</span><span class="aa-ic"><i class="bi bi-newspaper"></i></span><span class="aa-t">News</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="weather.html" data-page="weather" style="--i:8"><span class="aa-n">09</span><span class="aa-ic"><i class="bi bi-cloud-sun"></i></span><span class="aa-t">Weather</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="tools.html" data-page="tools" style="--i:9"><span class="aa-n">10</span><span class="aa-ic"><i class="bi bi-compass"></i></span><span class="aa-t">Tools</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="contact.html" data-page="contact" style="--i:10"><span class="aa-n">11</span><span class="aa-ic"><i class="bi bi-envelope"></i></span><span class="aa-t">Contact</span><i class="bi bi-arrow-right aa-go"></i></a>
+ </nav>
+ <div class="aa-side-actions">
+  <button type="button" id="aaSideSlideshow"><i class="bi bi-play-circle"></i> Slideshow</button>
+  <button type="button" id="aaSideTop"><i class="bi bi-arrow-up-circle"></i> Back to Top</button>
+ </div>
+ <div class="aa-side-foot"><i class="bi bi-compass"></i><span>EXPLORE WITH RESPECT</span></div>
+</aside>
+
+<!-- TOP NEON SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- ===== CINEMATIC PRELOADER ===== -->
+<div id="preloader">
+ <div class="loader-content">
+  <svg class="loader-svg" viewBox="0 0 220 110" aria-hidden="true">
+   <path class="ridge-path" d="M10 95 L58 38 L88 68 L132 16 L176 62 L195 45 L212 95" />
+   <path class="ridge-sub" d="M42 95 L88 55 L118 76 L152 44 L192 95" />
+  </svg>
+  <div class="loader-name">ALPINE ASCENTS</div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+  <div class="loader-bar"><span id="loaderBarFill"></span></div>
+  <small class="text-secondary" style="letter-spacing:2px;font-size:10px;">INITIALIZING SUMMIT TELEMETRY</small>
+ </div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+ <div class="container">
+  <a class="navbar-brand" href="../index.html">
+   <i class="bi bi-mountain"></i>
+   ALPINE <span class="text-blue">ASCENTS.</span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+   <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="mainNav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+    <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">ABOUT</a></li>
+    <li class="nav-item"><a class="nav-link" href="guide.html">GUIDE</a></li>
+    <li class="nav-item"><a class="nav-link" href="safety.html">SAFETY</a></li>
+    <li class="nav-item"><a class="nav-link" href="records.html">RECORDS</a></li>
+    <li class="nav-item"><a class="nav-link" href="clubs.html">CLUBS</a></li>
+    <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+    <li class="nav-item"><a class="nav-link" href="weather.html">WEATHER</a></li>
+    <li class="nav-item"><a class="nav-link" href="tools.html">TOOLS</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<div class="portal-strip"><div class="container d-flex flex-wrap justify-content-between gap-2"><span><i class="portal-dot"></i> ALPINE ASCENTS · EXPEDITION PORTAL</span><span><i class="bi bi-clock-history me-1"></i><span id="portalClock">LOCAL TIME INITIALIZING</span></span><span><i class="bi bi-globe2 me-1"></i><span id="portalLocation">GLOBAL MOUNTAIN EXPLORER</span></span></div></div>
+
+<main id="mainContent">
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85')">
+ <div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+   <a href="../index.html">HOME</a><span>/</span><span>About</span>
+  </nav>
+  <div class="page-kicker">ABOUT ALPINE ASCENTS</div>
+  <h1 class="page-title">A World Beyond <em>Ordinary.</em></h1>
+  <p class="page-lead">Alpine Ascents is an educational platform for people who are curious about mountains, climbing history, expedition preparation and responsible exploration. Learn the landscape before you stand on it.</p>
+  <div class="hero-chips">
+   <span class="hero-chip"><i class="bi bi-compass"></i>PLATFORM OVERVIEW</span>
+   <span class="hero-chip"><i class="bi bi-hourglass-split"></i>HISTORY OF MOUNTAINEERING</span>
+   <span class="hero-chip"><i class="bi bi-bullseye"></i>MISSION &amp; VISION</span>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section">
+ <div class="container">
+  <div class="aa-split">
+   <div class="reveal-left">
+    <div class="aa-image-frame">
+     <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=85" alt="Mountaineers approaching a high alpine ridge">
+     <div class="image-caption">
+      <strong>WHO WE ARE</strong>
+      <small>EDUCATION · EXPLORATION · RESPECT</small>
+     </div>
+    </div>
+   </div>
+   <div class="reveal-right aa-copy">
+    <span class="aa-eyebrow"><i class="bi bi-people"></i> WHO WE ARE</span>
+    <h2 class="section-title">A Learning Platform <span class="gradient-text">For the Mountains.</span></h2>
+    <div class="glow-line"></div>
+    <p>
+     Alpine Ascents brings destination information, climbing education, safety
+     guidance, mountain records, clubs, photography, news, weather and planning
+     tools together in one place.
+    </p>
+    <p>
+     The platform is written for beginners, hikers, climbers and anyone who
+     wants to understand mountain environments more deeply. It is educational
+     content, not a substitute for qualified instruction, professional guiding
+     or current local advice.
+    </p>
+    <div class="aa-mini-grid mt-4">
+     <div class="aa-mini"><i class="bi bi-book"></i><div><strong>Learn</strong><span>Clear, structured mountain knowledge</span></div></div>
+     <div class="aa-mini"><i class="bi bi-shield-check"></i><div><strong>Prepare</strong><span>Safety habits and planning checklists</span></div></div>
+     <div class="aa-mini"><i class="bi bi-globe2"></i><div><strong>Explore</strong><span>Peaks, ranges and mountain cultures</span></div></div>
+     <div class="aa-mini"><i class="bi bi-tree"></i><div><strong>Respect</strong><span>Conservation and responsible travel</span></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint">
+ <div class="container">
+  <div class="aa-mv-grid">
+   <article class="aa-mv reveal">
+    <span class="aa-eyebrow"><i class="bi bi-compass"></i> OUR MISSION</span>
+    <h3>Make mountain knowledge accessible.</h3>
+    <p>To provide clear educational information about mountains, expeditions, mountain history, safety awareness and responsible adventure — so that every visitor can explore with greater understanding.</p>
+   </article>
+   <article class="aa-mv reveal">
+    <span class="aa-eyebrow"><i class="bi bi-globe2"></i> OUR VISION</span>
+    <h3>Inspire a lifelong respect for high places.</h3>
+    <p>To inspire people to understand nature, appreciate the world's remarkable mountain environments and protect them for the communities, wildlife and future explorers who depend on them.</p>
+   </article>
+  </div>
+  <div class="aa-value-grid mt-4">
+   <div class="aa-value reveal"><i class="bi bi-mortarboard"></i><h4>Education</h4><p>Knowledge is the first piece of equipment. Learn the terrain, the weather and the history before you travel.</p></div>
+   <div class="aa-value reveal"><i class="bi bi-shield-check"></i><h4>Safety</h4><p>Preparation, conservative decisions and professional guidance matter more than any summit.</p></div>
+   <div class="aa-value reveal"><i class="bi bi-hourglass-split"></i><h4>Heritage</h4><p>Mountain history is written by communities, guides, scientists and explorers across generations.</p></div>
+   <div class="aa-value reveal"><i class="bi bi-people"></i><h4>Community</h4><p>Clubs, mentors and local knowledge turn individual curiosity into shared experience.</p></div>
+   <div class="aa-value reveal"><i class="bi bi-tree"></i><h4>Conservation</h4><p>Fragile alpine ecosystems need careful visitors who leave no trace and support local stewardship.</p></div>
+   <div class="aa-value reveal"><i class="bi bi-compass"></i><h4>Exploration</h4><p>Curiosity should be paired with humility, preparation and respect for the unknown.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="history" id="history">
+ <div class="container position-relative">
+  <div class="history-intro text-center reveal">
+   <div class="history-kicker">THE HISTORY OF MOUNTAINEERING</div>
+   <h2 class="section-title mt-4">A Legacy Written <span class="gradient-text">in the Mountains.</span></h2>
+   <p class="history-lead">From the first recorded climbs in the Alps to today's connected expeditions, mountain exploration is a story of curiosity, discovery, teamwork and respect for nature. Travel through the milestones that shaped mountaineering around the world.</p>
+   <div class="glow-line mx-auto mt-4"></div>
+  </div>
+  <div class="history-facts reveal">
+   <div class="history-fact"><strong>1786</strong><span>EARLY ALPINE MILESTONE</span></div>
+   <div class="history-fact"><strong>1953</strong><span>EVEREST FIRST ASCENT</span></div>
+   <div class="history-fact"><strong>7</strong><span>CONTINENTS TO EXPLORE</span></div>
+  </div>
+  <div class="timeline" id="historyTimeline"><div class="timeline-track"><div class="timeline-fill" id="timelineFill"></div></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">01 / ORIGINS</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000" alt="French Alps mountain landscape" loading="lazy"></div><div class="history-card-body"><span class="history-year">1786 · FIRST RECORDED ASCENT</span><h4>Mont Blanc: A New Chapter Begins</h4><p>On 8 August 1786, Jacques Balmat and Michel-Gabriel Paccard reached the summit of Mont Blanc in the French Alps. Their achievement became a landmark in alpinism and inspired generations of mountain explorers.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">02 / GOLDEN AGE</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1000" alt="Alpine peaks" loading="lazy"></div><div class="history-card-body"><span class="history-year">1854–1865 · THE GOLDEN AGE</span><h4>The Golden Age of Alpinism</h4><p>Climbing in the European Alps developed rapidly. Explorers mapped routes and attempted challenging summits; the first ascent of the Matterhorn in 1865 became one of the era's best-known events.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">03 / DISCOVERY</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=1000" alt="Himalayan mountain region" loading="lazy"></div><div class="history-card-body"><span class="history-year">1900–1940 · HIMALAYAN EXPLORATION</span><h4>Expeditions Turn Toward the Himalayas</h4><p>Expeditions increasingly focused on the great ranges of Asia. Teams surveyed remote valleys, studied glaciers and attempted high peaks, building geographical and scientific knowledge for future generations.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">04 / EVEREST</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1000" alt="High mountain panorama" loading="lazy"></div><div class="history-card-body"><span class="history-year">1953 · A WORLD-FAMOUS MILESTONE</span><h4>The First Confirmed Everest Ascent</h4><p>On 29 May 1953, Edmund Hillary and Tenzing Norgay reached the summit of Mount Everest. Their achievement became one of the most celebrated milestones in exploration history.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">05 / KARAKORAM</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1000" alt="Snow-covered mountain peaks" loading="lazy"></div><div class="history-card-body"><span class="history-year">1954 · K2 FIRST ASCENT</span><h4>A Landmark in the Karakoram</h4><p>On 31 July 1954, Italian climbers Achille Compagnoni and Lino Lacedelli reached the summit of K2. The ascent became a major chapter in the history of high-altitude mountaineering.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">06 / INNOVATION</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1000" alt="Dramatic mountain summit" loading="lazy"></div><div class="history-card-body"><span class="history-year">1978 · HIGH-ALTITUDE BENCHMARK</span><h4>Everest Without Supplemental Oxygen</h4><p>In 1978, Reinhold Messner and Peter Habeler completed the first successful Everest ascent without supplemental bottled oxygen, marking a notable moment in high-altitude climbing history.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">07 / TECHNOLOGY</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1000" alt="Mountain range in sunlight" loading="lazy"></div><div class="history-card-body"><span class="history-year">1990s–2000s · DIGITAL ERA</span><h4>Technology Transforms Expedition Planning</h4><p>Digital maps, satellite communication, improved forecasts and modern equipment became increasingly important to expedition planning, helping teams understand conditions and communicate across remote regions.</p></div></article></div>
+   <div class="timeline-item"><article class="history-card"><span class="history-index">08 / THE FUTURE</span><div class="history-image-wrap"><img class="history-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000" alt="Mountain lake and alpine peaks" loading="lazy"></div><div class="history-card-body"><span class="history-year">2010s–TODAY · RESPONSIBLE EXPLORATION</span><h4>A New Focus on Sustainability</h4><p>Modern mountaineering increasingly emphasizes environmental care, local communities, responsible tourism and reducing waste in fragile mountain regions. Protecting the landscape is part of the expedition's legacy.</p></div></article></div>
+  </div>
+  <div class="history-note reveal"><i class="bi bi-compass text-info me-2"></i><strong class="text-white">The story continues.</strong> Every generation adds new knowledge to mountain exploration. The future depends on curiosity, preparation, teamwork and respect for nature.</div>
+ </div>
+</section>
+
+<section id="mountain-explorer" class="feature-section py-5 py-lg-6">
+ <div class="container py-4">
+  <div class="text-center mb-5 reveal">
+   <span class="feature-eyebrow"><i class="bi bi-compass"></i> COUNTRY DISCOVERY</span>
+   <h2 class="feature-heading mt-3">Interactive <span class="gradient-text">Mountain Explorer.</span></h2>
+   <p class="feature-lead">Choose a country to explore its celebrated mountain regions, notable peaks and a short introduction to their geographic and cultural history.</p>
+  </div>
+  <div class="row g-3 mb-4" id="explorerCountryGrid">
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card active w-100 text-start" type="button" data-country="nepal"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=700&q=85" alt="Nepal Himalayan mountains"><div class="explorer-card-body"><small>ASIA</small><h4>Nepal</h4><p>Himalayan highlands</p></div></button></div>
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card w-100 text-start" type="button" data-country="pakistan"><img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=700&q=85" alt="Karakoram mountains in Pakistan"><div class="explorer-card-body"><small>ASIA</small><h4>Pakistan</h4><p>Karakoram ranges</p></div></button></div>
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card w-100 text-start" type="button" data-country="switzerland"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=700&q=85" alt="Swiss Alps"><div class="explorer-card-body"><small>EUROPE</small><h4>Switzerland</h4><p>Alpine landscapes</p></div></button></div>
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card w-100 text-start" type="button" data-country="usa"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="North American mountain landscape"><div class="explorer-card-body"><small>NORTH AMERICA</small><h4>USA</h4><p>Alaska and Rockies</p></div></button></div>
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card w-100 text-start" type="button" data-country="tanzania"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=700&q=85" alt="Tanzania landscape"><div class="explorer-card-body"><small>AFRICA</small><h4>Tanzania</h4><p>Eastern African highlands</p></div></button></div>
+   <div class="col-6 col-md-4 col-lg-2"><button class="explorer-card w-100 text-start" type="button" data-country="argentina"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Andes mountain range"><div class="explorer-card-body"><small>SOUTH AMERICA</small><h4>Argentina</h4><p>Andes mountain chain</p></div></button></div>
+  </div>
+  <div class="explorer-detail reveal" id="explorerDetail" aria-live="polite">
+   <div class="row g-4 align-items-center">
+    <div class="col-lg-7"><div class="feature-kicker mb-2" id="explorerContinent">ASIA · HIMALAYAN REGION</div><h3 id="explorerCountryName">Nepal</h3><p class="feature-muted mb-3" id="explorerHistory">Nepal is home to a large section of the Himalayan range. Its mountain geography has shaped local communities, cultural traditions and the history of high-altitude exploration.</p><div class="d-flex flex-wrap gap-2" id="explorerMountains"><span class="feature-chip">Mount Everest</span><span class="feature-chip">Lhotse</span><span class="feature-chip">Annapurna</span></div></div>
+    <div class="col-lg-5"><div class="row g-2"><div class="col-6"><div class="explorer-fact"><small>FEATURED PEAK</small><strong id="explorerPeak">Mount Everest</strong></div></div><div class="col-6"><div class="explorer-fact"><small>MAJOR RANGE</small><strong id="explorerRange">Himalaya</strong></div></div><div class="col-12"><div class="explorer-fact"><small>GEOGRAPHIC NOTE</small><strong id="explorerNote">Home to the world's highest mountain above sea level.</strong></div></div></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="cinematic-story" class="feature-section py-5 py-lg-6">
+ <div class="container py-4">
+  <div class="text-center mb-5 reveal">
+   <span class="feature-eyebrow"><i class="bi bi-film"></i> A VISUAL MOUNTAIN JOURNEY</span>
+   <h2 class="feature-heading mt-3">Cinematic <span class="gradient-text">Story Mode.</span></h2>
+   <p class="feature-lead">Scroll through four chapters where mountain landscapes, history and atmosphere unfold as a visual story.</p>
+  </div>
+  <div id="storyTimeline">
+   <article class="story-stage active" data-story-step="1">
+    <div class="story-image-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=90" alt="Snow-covered Himalayan mountain range"></div>
+    <div class="story-copy"><span class="story-number">CHAPTER 01 / THE CALL</span><h3>Where the Earth Touches the Sky.</h3><p>Across continents, great mountain ranges shape the horizon. Their peaks, valleys and glaciers tell stories written over immense spans of geological time.</p><div class="story-progress"><span></span></div></div>
+   </article>
+   <article class="story-stage" data-story-step="2">
+    <div class="story-image-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1400&q=90" alt="Golden sunrise over alpine peaks"></div>
+    <div class="story-copy"><span class="story-number">CHAPTER 02 / FIRST LIGHT</span><h3>A World Revealed by Dawn.</h3><p>As sunlight reaches the high ridgelines, the landscape changes colour. Every mountain region has its own character, climate and natural history.</p><div class="story-progress"><span></span></div></div>
+   </article>
+   <article class="story-stage" data-story-step="3">
+    <div class="story-image-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=90" alt="Starry night above a mountain peak"></div>
+    <div class="story-copy"><span class="story-number">CHAPTER 03 / THE SILENCE</span><h3>Beyond the Clouds, Beneath the Stars.</h3><p>Mountain environments are home to remarkable ecosystems and fragile landscapes. Learning about them begins with curiosity and respect for nature.</p><div class="story-progress"><span></span></div></div>
+   </article>
+   <article class="story-stage" data-story-step="4">
+    <div class="story-image-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1400&q=90" alt="Glacier and dramatic mountain valley"></div>
+    <div class="story-copy"><span class="story-number">CHAPTER 04 / THE LEGACY</span><h3>Protect the Wonder That Remains.</h3><p>Glaciers, wildlife and mountain communities are part of a shared natural heritage. The story of exploration is also a responsibility to protect these places for future generations.</p><div class="story-progress"><span></span></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint">
+ <div class="container">
+  <div class="aa-cta reveal">
+   <span class="aa-eyebrow"><i class="bi bi-journal-richtext"></i> CONTINUE LEARNING</span>
+   <h2>Understand the Mountain. Then Plan the Journey.</h2>
+   <p>Move from the story of mountaineering into practical preparation, safety awareness and the skills that make responsible exploration possible.</p>
+   <div class="d-flex flex-wrap justify-content-center gap-3">
+    <a href="guide.html" class="btn btn-main magnetic-item">OPEN THE FIELD GUIDE <i class="bi bi-arrow-right ms-2"></i></a>
+    <a href="safety.html" class="btn-outline magnetic-item"><i class="bi bi-shield-check"></i> READ SAFETY GUIDANCE</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-5">
+    <div class="footer-logo mb-3"><i class="bi bi-mountain text-info"></i> ALPINE <span class="text-blue">ASCENTS.</span></div>
+    <p class="footer-text">Discover the world of mountaineering through education, mountain history, exploration and environmental awareness. Explore responsibly. Learn continuously. Respect nature.</p>
+    <div class="mt-4">
+     <a href="../index.html" class="social-link magnetic-item" aria-label="Home"><i class="bi bi-house"></i></a>
+     <a href="gallery.html" class="social-link magnetic-item" aria-label="Gallery"><i class="bi bi-images"></i></a>
+     <a href="news.html" class="social-link magnetic-item" aria-label="News"><i class="bi bi-newspaper"></i></a>
+     <a href="contact.html" class="social-link magnetic-item" aria-label="Contact"><i class="bi bi-envelope"></i></a>
+    </div>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">EXPLORE</h5>
+    <a href="../index.html" class="footer-link">Home</a>
+    <a href="about.html" class="footer-link">About</a>
+    <a href="guide.html" class="footer-link">Field Guide</a>
+    <a href="safety.html" class="footer-link">Safety</a>
+    <a href="records.html" class="footer-link">Records</a>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">FIELD DESK</h5>
+    <a href="clubs.html" class="footer-link">Clubs</a>
+    <a href="gallery.html" class="footer-link">Gallery</a>
+    <a href="news.html" class="footer-link">News</a>
+    <a href="weather.html" class="footer-link">Weather</a>
+    <a href="tools.html" class="footer-link">Tools</a>
+   </div>
+   <div class="col-lg-3">
+    <h5 class="footer-heading">OUR MISSION</h5>
+    <p class="footer-text">Education first. Preparation always. Protect the mountains for the people and wildlife who call them home.</p>
+    <a href="contact.html" class="btn btn-main magnetic-item mt-2">CONTACT US <i class="bi bi-arrow-right ms-2"></i></a>
+   </div>
+  </div>
+  <hr class="border-secondary mt-5">
+  <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+   <p class="footer-text mb-0">© <span class="current-year">2026</span> Alpine Ascents. All rights reserved.</p>
+   <p class="footer-text mb-0">EDUCATIONAL MOUNTAIN EXPLORATION · <a class="footer-link" href="about.html">ABOUT THIS PROJECT</a></p>
+  </div>
+ </div>
+</footer>
+
+<div class="ticker">
+ <div class="ticker-track">
+  <span id="tickerText">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>EXPLORE RESPONSIBLY • PROTECT MOUNTAINS</span>
+  <span id="tickerText2">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>DISCOVER NATURE • RESPECT THE ENVIRONMENT</span>
+ </div>
+</div>
+
+<!-- ===== FLOATING MOUNTAIN ASSISTANT ===== -->
+<div class="aa-assistant" id="aaAssistantWidget" data-assistant>
+ <div class="aa-assistant-panel" id="aaAssistantPanel" data-aa-panel role="dialog" aria-label="Mountain assistant" aria-hidden="true">
+  <div class="aa-assistant-glow" aria-hidden="true"></div>
+  <div class="aa-assistant-head">
+   <div class="d-flex align-items-center gap-2">
+    <span class="aa-assistant-orb"><i class="bi bi-robot"></i><span class="aa-assistant-online" data-aa-mode-dot></span></span>
+    <div>
+     <strong class="d-block">Mountain Assistant</strong>
+     <small class="aa-assistant-mode" data-aa-mode>AI READY · ASK ME</small>
+    </div>
+   </div>
+   <button type="button" class="aa-assistant-close" data-aa-close aria-label="Close assistant"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="aa-assistant-log" data-aa-log aria-live="polite" aria-relevant="additions text">
+   <div class="assistant-msg bot"><p>Hi! Ask me about mountains, safety, destinations or where to start.</p></div>
+  </div>
+  <div class="aa-assistant-suggest">
+   <span class="aa-assistant-label"><i class="bi bi-lightning-charge"></i> TRY ASKING</span>
+   <div class="assistant-suggestions aa-assistant-chips">
+    <button type="button" class="assistant-chip" data-ai-question="What should I pack for a first trek?"><i class="bi bi-bag"></i> What should I pack?</button>
+    <button type="button" class="assistant-chip" data-ai-question="Which mountain is best for beginners?"><i class="bi bi-mountain"></i> Beginner peaks</button>
+    <button type="button" class="assistant-chip" data-ai-question="Tell me about Everest"><i class="bi bi-flag"></i> About Everest</button>
+    <button type="button" class="assistant-chip" data-ai-question="How do I travel responsibly?"><i class="bi bi-globe2"></i> Responsible travel</button>
+   </div>
+  </div>
+  <form class="assistant-input-row aa-assistant-input" data-aa-form>
+   <input type="text" class="form-control" data-aa-input maxlength="240" autocomplete="off" placeholder="Ask a mountain question..." aria-label="Ask the mountain assistant">
+   <button type="button" class="btn btn-main" data-aa-send aria-label="Send" title="Send"><i class="bi bi-send"></i></button>
+   <button type="button" class="btn-outline" data-aa-mic aria-label="Speak your question" title="Speak your question"><i class="bi bi-mic"></i></button>
+   <button type="button" class="btn-outline" data-aa-speak aria-label="Read the last answer" title="Read the last answer"><i class="bi bi-volume-up"></i></button>
+   <button type="button" class="btn-outline" data-aa-reset aria-label="Reset chat" title="Reset chat"><i class="bi bi-arrow-counterclockwise"></i></button>
+  </form>
+  <div class="aa-assistant-foot">
+   <p class="aa-assistant-status" data-aa-status aria-live="polite">Educational assistant only — not professional, medical or safety advice.</p>
+   <span class="aa-assistant-hint"><kbd>↵</kbd> SEND</span>
+  </div>
+ </div>
+ <button type="button" class="aa-assistant-fab" data-aa-toggle aria-label="Open mountain assistant" aria-expanded="false" aria-controls="aaAssistantPanel">
+  <i class="bi bi-robot aa-fab-open"></i><i class="bi bi-x-lg aa-fab-close"></i>
+  <span class="aa-assistant-fab-label aa-fab-label-open">ASK AI</span><span class="aa-assistant-fab-label aa-fab-label-close">CLOSE</span>
+ </button>
+ <span class="aa-assistant-tip" aria-hidden="true">Your mountain desk · ask me anything</span>
+</div>
+
+<a href="../index.html" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/assistant.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+</body>
+</html>

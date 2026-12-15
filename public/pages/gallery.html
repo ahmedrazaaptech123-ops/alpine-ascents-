@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061421">
+<title>Mountain Gallery | Alpine Ascents</title>
+<meta name="description" content="Explore a curated mountain photo gallery featuring Everest, K2, Matterhorn, Nanga Parbat, Denali and Mont Blanc, plus a cinematic mountain film room.">
+<meta name="author" content="Alpine Ascents">
+<link rel="canonical" href="https://alpine-ascents-project.netlify.app/pages/gallery.html">
+<meta property="og:url" content="https://alpine-ascents-project.netlify.app/pages/gallery.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alpine Ascents">
+<meta property="og:title" content="Mountain Gallery | Alpine Ascents">
+<meta property="og:description" content="Explore a curated mountain photo gallery featuring Everest, K2, Matterhorn, Nanga Parbat, Denali and Mont Blanc, plus a cinematic mountain film room.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="../css/components.css" rel="stylesheet">
+<link href="../css/animations.css" rel="stylesheet">
+<link href="../css/responsive.css" rel="stylesheet">
+
+</head>
+
+<body data-page="gallery" class="page-gallery">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+<!-- ===== PREMIUM QUICK ACCESS SIDEBAR ===== -->
+<button id="premiumSideToggle" class="aa-side-toggle" type="button" aria-label="Open quick navigation" aria-expanded="false">
+ <svg class="aa-ring" viewBox="0 0 60 60" aria-hidden="true"><circle class="aa-ring-bg" cx="30" cy="30" r="27"/><circle class="aa-ring-fg" id="aaRing" cx="30" cy="30" r="27"/></svg>
+ <span class="aa-burger" aria-hidden="true"><i></i><i></i><i></i></span>
+ <span class="aa-toggle-label">EXPLORE</span>
+</button>
+<div id="premiumSideBackdrop" class="aa-side-backdrop"></div>
+<aside id="premiumQuickSidebar" class="aa-side" aria-hidden="true" aria-label="Quick navigation">
+ <div class="aa-side-glow" aria-hidden="true"></div>
+ <div class="aa-side-head">
+  <div class="aa-logo"><span>AA</span></div>
+  <div class="aa-head-tx"><small>ALPINE ASCENTS</small><h3>Explore Portal</h3></div>
+  <button id="premiumSideClose" class="aa-side-close" type="button" aria-label="Close navigation"><i class="bi bi-x-lg"></i></button>
+ </div>
+ <div class="aa-now">
+  <div class="aa-now-top"><span><i class="bi bi-broadcast"></i> YOU ARE HERE</span><b id="aaNowPct">0%</b></div>
+  <strong id="aaNowName">Gallery</strong>
+  <div class="aa-now-bar"><span id="aaNowBar"></span></div>
+ </div>
+ <nav class="aa-side-nav">
+  <div class="aa-group">MAIN EXPERIENCE</div>
+  <a href="../index.html" data-page="home" style="--i:0"><span class="aa-n">01</span><span class="aa-ic"><i class="bi bi-house"></i></span><span class="aa-t">Home</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="about.html" data-page="about" style="--i:1"><span class="aa-n">02</span><span class="aa-ic"><i class="bi bi-info-circle"></i></span><span class="aa-t">About</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="guide.html" data-page="guide" style="--i:2"><span class="aa-n">03</span><span class="aa-ic"><i class="bi bi-journal-richtext"></i></span><span class="aa-t">Guide</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="safety.html" data-page="safety" style="--i:3"><span class="aa-n">04</span><span class="aa-ic"><i class="bi bi-shield-check"></i></span><span class="aa-t">Safety</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="records.html" data-page="records" style="--i:4"><span class="aa-n">05</span><span class="aa-ic"><i class="bi bi-trophy"></i></span><span class="aa-t">Records</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="clubs.html" data-page="clubs" style="--i:5"><span class="aa-n">06</span><span class="aa-ic"><i class="bi bi-people"></i></span><span class="aa-t">Clubs</span><i class="bi bi-arrow-right aa-go"></i></a>
+  <div class="aa-group">FIELD DESK</div>
+  <a href="gallery.html" data-page="gallery" style="--i:6" class="is-current" aria-current="page"><span class="aa-n">07</span><span class="aa-ic"><i class="bi bi-images"></i></span><span class="aa-t">Gallery</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="news.html" data-page="news" style="--i:7"><span class="aa-n">08</span><span class="aa-ic"><i class="bi bi-newspaper"></i></span><span class="aa-t">News</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="weather.html" data-page="weather" style="--i:8"><span class="aa-n">09</span><span class="aa-ic"><i class="bi bi-cloud-sun"></i></span><span class="aa-t">Weather</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="tools.html" data-page="tools" style="--i:9"><span class="aa-n">10</span><span class="aa-ic"><i class="bi bi-compass"></i></span><span class="aa-t">Tools</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="contact.html" data-page="contact" style="--i:10"><span class="aa-n">11</span><span class="aa-ic"><i class="bi bi-envelope"></i></span><span class="aa-t">Contact</span><i class="bi bi-arrow-right aa-go"></i></a>
+ </nav>
+ <div class="aa-side-actions">
+  <button type="button" id="aaSideSlideshow"><i class="bi bi-play-circle"></i> Slideshow</button>
+  <button type="button" id="aaSideTop"><i class="bi bi-arrow-up-circle"></i> Back to Top</button>
+ </div>
+ <div class="aa-side-foot"><i class="bi bi-compass"></i><span>EXPLORE WITH RESPECT</span></div>
+</aside>
+
+<!-- TOP NEON SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- ===== CINEMATIC PRELOADER ===== -->
+<div id="preloader">
+ <div class="loader-content">
+  <svg class="loader-svg" viewBox="0 0 220 110" aria-hidden="true">
+   <path class="ridge-path" d="M10 95 L58 38 L88 68 L132 16 L176 62 L195 45 L212 95" />
+   <path class="ridge-sub" d="M42 95 L88 55 L118 76 L152 44 L192 95" />
+  </svg>
+  <div class="loader-name">ALPINE ASCENTS</div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+  <div class="loader-bar"><span id="loaderBarFill"></span></div>
+  <small class="text-secondary" style="letter-spacing:2px;font-size:10px;">INITIALIZING SUMMIT TELEMETRY</small>
+ </div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+ <div class="container">
+  <a class="navbar-brand" href="../index.html">
+   <i class="bi bi-mountain"></i>
+   ALPINE <span class="text-blue">ASCENTS.</span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+   <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="mainNav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+    <li class="nav-item"><a class="nav-link" href="guide.html">GUIDE</a></li>
+    <li class="nav-item"><a class="nav-link" href="safety.html">SAFETY</a></li>
+    <li class="nav-item"><a class="nav-link" href="records.html">RECORDS</a></li>
+    <li class="nav-item"><a class="nav-link" href="clubs.html">CLUBS</a></li>
+    <li class="nav-item"><a class="nav-link active" href="gallery.html" aria-current="page">GALLERY</a></li>
+    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+    <li class="nav-item"><a class="nav-link" href="weather.html">WEATHER</a></li>
+    <li class="nav-item"><a class="nav-link" href="tools.html">TOOLS</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<div class="portal-strip"><div class="container d-flex flex-wrap justify-content-between gap-2"><span><i class="portal-dot"></i> ALPINE ASCENTS · EXPEDITION PORTAL</span><span><i class="bi bi-clock-history me-1"></i><span id="portalClock">LOCAL TIME INITIALIZING</span></span><span><i class="bi bi-globe2 me-1"></i><span id="portalLocation">GLOBAL MOUNTAIN EXPLORER</span></span></div></div>
+
+<main id="mainContent">
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2000&q=85')">
+ <div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+   <a href="../index.html">HOME</a><span>/</span><span>Gallery</span>
+  </nav>
+  <div class="page-kicker">MOUNTAIN GALLERY</div>
+  <h1 class="page-title">The World Above <em>the Clouds.</em></h1>
+  <p class="page-lead">A curated visual archive of iconic summits, glaciers, expeditions and wild mountain places. Open any frame for a full-screen slideshow, or step into the film room for mountain motion.</p>
+  <div class="hero-chips">
+   <span class="hero-chip"><i class="bi bi-images"></i>12 CURATED FRAMES</span>
+   <span class="hero-chip"><i class="bi bi-collection-play"></i>FULL-SCREEN SLIDESHOW</span>
+   <span class="hero-chip"><i class="bi bi-film"></i>CINEMATIC FILM ROOM</span>
+  </div>
+ </div>
+</section>
+
+<section id="gallery" class="ag-gallery">
+  <div class="ag-bg" aria-hidden="true"><span class="ag-orb ag-orb-1"></span><span class="ag-orb ag-orb-2"></span><div class="ag-snow"></div></div>
+  <div class="container position-relative">
+    <div class="ag-head">
+      <div class="ag-head-copy reveal-left">
+        <div class="section-tag">THE ALPINE VISUAL ARCHIVE</div>
+        <h2 class="section-title">Beyond the <span class="gradient-text">Summit</span></h2>
+        <p class="ag-sub">A curated collection of iconic peaks and mountain landscapes. Open any frame, or watch them all as a full-screen slideshow.</p>
+      </div>
+      <div class="ag-head-side reveal-right">
+        <div class="ag-stats">
+          <div><b>12</b><span>FRAMES</span></div>
+          <div><b>04</b><span>COLLECTIONS</span></div>
+          <div><b>HD</b><span>QUALITY</span></div>
+        </div>
+        <button type="button" class="ag-start" id="agStartShow">
+          <span class="ag-start-ic"><i class="bi bi-play-fill"></i></span>
+          <span class="ag-start-tx"><b>Start Slideshow</b><small>Full screen • auto play</small></span>
+          <i class="bi bi-arrow-right ag-start-go"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="ag-toolbar reveal">
+      <div class="ag-filters" role="group" aria-label="Filter gallery">
+        <span class="ag-filter-indicator" aria-hidden="true"></span>
+        <button type="button" class="ag-filter active" data-filter="all" aria-pressed="true">All Frames <em>12</em></button>
+        <button type="button" class="ag-filter" data-filter="peaks" aria-pressed="false">Summits <em>06</em></button>
+        <button type="button" class="ag-filter" data-filter="glaciers" aria-pressed="false">Glaciers <em>02</em></button>
+        <button type="button" class="ag-filter" data-filter="trails" aria-pressed="false">Expeditions <em>02</em></button>
+        <button type="button" class="ag-filter" data-filter="wild" aria-pressed="false">Wilderness <em>02</em></button>
+      </div>
+      <div class="ag-count"><b id="agCount">12</b> VISUAL STORIES</div>
+    </div>
+
+    <div class="ag-grid" id="agGrid">
+      <figure class="ag-tile ag-xl reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=300&q=70" data-title="Mount Everest" data-desc="The highest mountain above sea level, rising above the Khumbu" data-series="Summit Series • Himalaya" tabindex="0" role="button" aria-label="Open Mount Everest in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=80" alt="Mount Everest and Himalayan peaks under stars" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">01</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Himalaya</small><strong>Mount Everest</strong><em>The highest mountain above sea level, rising above the Khumbu</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=300&q=70" data-title="K2" data-desc="The savage mountain of the Karakoram, steep and uncompromising" data-series="Summit Series • Karakoram" tabindex="0" role="button" aria-label="Open K2 in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=80" alt="Dramatic Karakoram mountain peaks" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">02</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Karakoram</small><strong>K2</strong><em>The savage mountain of the Karakoram, steep and uncompromising</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=300&q=70" data-title="Matterhorn" data-desc="The iconic pyramid of the Pennine Alps above Zermatt" data-series="Summit Series • Swiss Alps" tabindex="0" role="button" aria-label="Open Matterhorn in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1100&q=80" alt="The Matterhorn in the Swiss Alps" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">03</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Swiss Alps</small><strong>Matterhorn</strong><em>The iconic pyramid of the Pennine Alps above Zermatt</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=300&q=70" data-title="Nanga Parbat" data-desc="The naked mountain, western anchor of the Himalaya" data-series="Summit Series • Pakistan" tabindex="0" role="button" aria-label="Open Nanga Parbat in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1100&q=80" alt="High snow-covered mountain landscape" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">04</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Pakistan</small><strong>Nanga Parbat</strong><em>The naked mountain, western anchor of the Himalaya</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=300&q=70" data-title="Denali" data-desc="North America's highest peak, rising above the Alaskan wilderness" data-series="Summit Series • Alaska" tabindex="0" role="button" aria-label="Open Denali in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=80" alt="Denali and Alaskan mountain wilderness" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">05</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Alaska</small><strong>Denali</strong><em>North America's highest peak, rising above the Alaskan wilderness</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-l reveal" data-category="peaks" data-full="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=300&q=70" data-title="Mont Blanc" data-desc="The white mountain, birthplace of modern alpinism" data-series="Summit Series • Alps" tabindex="0" role="button" aria-label="Open Mont Blanc in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1100&q=80" alt="Mont Blanc massif at golden hour" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">06</span><span class="ag-chip">Summits</span></div>
+          <figcaption><small>Summit Series • Alps</small><strong>Mont Blanc</strong><em>The white mountain, birthplace of modern alpinism</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-l reveal" data-category="glaciers" data-full="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=300&q=70" data-title="Glacial Valleys" data-desc="Ancient ice carving a path through stone and time" data-series="Ice Worlds • Glacier" tabindex="0" role="button" aria-label="Open Glacial Valleys in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1100&q=80" alt="Glacial mountain valley" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">07</span><span class="ag-chip">Glaciers</span></div>
+          <figcaption><small>Ice Worlds • Glacier</small><strong>Glacial Valleys</strong><em>Ancient ice carving a path through stone and time</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="glaciers" data-full="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=300&q=70" data-title="White Horizon" data-desc="Snow ridges fading into cloud and light" data-series="Ice Worlds • Snow Ridge" tabindex="0" role="button" aria-label="Open White Horizon in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1100&q=80" alt="Snowy mountain ridge in cold blue light" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">08</span><span class="ag-chip">Glaciers</span></div>
+          <figcaption><small>Ice Worlds • Snow Ridge</small><strong>White Horizon</strong><em>Snow ridges fading into cloud and light</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-l reveal" data-category="trails" data-full="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=300&q=70" data-title="The High Route" data-desc="A journey across an alpine trail toward distant summits" data-series="Trail Stories • Expedition" tabindex="0" role="button" aria-label="Open The High Route in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1100&q=80" alt="Hikers travelling along a mountain trail" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">09</span><span class="ag-chip">Expeditions</span></div>
+          <figcaption><small>Trail Stories • Expedition</small><strong>The High Route</strong><em>A journey across an alpine trail toward distant summits</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="trails" data-full="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=300&q=70" data-title="Ridge Ascent" data-desc="Movement, trust and focus on exposed ground" data-series="Trail Stories • Climb" tabindex="0" role="button" aria-label="Open Ridge Ascent in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1100&q=80" alt="Climber on a mountain route" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">10</span><span class="ag-chip">Expeditions</span></div>
+          <figcaption><small>Trail Stories • Climb</small><strong>Ridge Ascent</strong><em>Movement, trust and focus on exposed ground</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-m reveal" data-category="wild" data-full="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=300&q=70" data-title="Mirror Lake" data-desc="Still water reflecting the alpine world" data-series="Wild Places • Alpine Lake" tabindex="0" role="button" aria-label="Open Mirror Lake in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=80" alt="Mountain lake reflecting surrounding peaks" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">11</span><span class="ag-chip">Wilderness</span></div>
+          <figcaption><small>Wild Places • Alpine Lake</small><strong>Mirror Lake</strong><em>Still water reflecting the alpine world</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+      <figure class="ag-tile ag-w reveal" data-category="wild" data-full="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2000&q=85" data-thumb="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=300&q=70" data-title="Last Light" data-desc="Evening calm across a mountain valley" data-series="Wild Places • Valley" tabindex="0" role="button" aria-label="Open Last Light in slideshow">
+        <div class="ag-tile-in">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80" alt="Mountain valley in evening light" loading="lazy">
+          <span class="ag-shine" aria-hidden="true"></span>
+          <div class="ag-tile-top"><span class="ag-num">12</span><span class="ag-chip">Wilderness</span></div>
+          <figcaption><small>Wild Places • Valley</small><strong>Last Light</strong><em>Evening calm across a mountain valley</em></figcaption>
+          <span class="ag-open" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+        </div>
+      </figure>
+    </div>
+
+    <div class="ag-features reveal">
+      <div class="ag-feature"><i class="bi bi-camera"></i><div><strong>Curated Collection</strong><small>Mountain moments from around the world</small></div></div>
+      <div class="ag-feature"><i class="bi bi-collection-play"></i><div><strong>Cinematic Slideshow</strong><small>Auto play, speed control, full screen</small></div></div>
+      <div class="ag-feature"><i class="bi bi-hand-index-thumb"></i><div><strong>Easy to Close</strong><small>Tap ×, press Esc, or click outside</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Full-screen gallery viewer (required by js/gallery.js) -->
+<div class="ag-viewer" id="agViewer" hidden aria-hidden="true" role="dialog" aria-label="Gallery slideshow">
+  <div class="ag-v-bg" id="agVBg"></div>
+  <div class="ag-v-top">
+    <div class="ag-v-brand"><i class="bi bi-mountain"></i><span>ALPINE ASCENTS / VISUAL ARCHIVE</span></div>
+    <div class="ag-v-count"><b id="agVIndex">01</b><span>/</span><span id="agVTotal">12</span></div>
+    <div class="ag-v-tools">
+      <button type="button" class="ag-v-tool" id="agVSpeed" aria-label="Change slideshow speed"><i class="bi bi-speedometer2"></i><span>5s</span></button>
+      <button type="button" class="ag-v-tool" id="agVPlay" aria-label="Play or pause slideshow"><i class="bi bi-pause-fill"></i><span>PAUSE</span></button>
+      <button type="button" class="ag-v-tool" id="agVFull" aria-label="Toggle full screen"><i class="bi bi-arrows-fullscreen"></i><span>FULL</span></button>
+      <button type="button" class="ag-v-close" id="agVClose" aria-label="Close slideshow"><i class="bi bi-x-lg"></i><span>CLOSE</span></button>
+    </div>
+  </div>
+  <div class="ag-v-progress" id="agVProgress"><span id="agVBar"></span></div>
+  <div class="ag-v-stage" id="agVStage">
+    <button type="button" class="ag-v-nav prev" id="agVPrev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>
+    <div class="ag-v-frame" id="agVFrame">
+      <div class="ag-v-zoom" id="agVZoom">
+        <img class="ag-v-img" alt="" />
+        <img class="ag-v-img" alt="" />
+      </div>
+    </div>
+    <button type="button" class="ag-v-nav next" id="agVNext" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>
+  </div>
+  <div class="ag-v-bottom">
+    <div class="ag-v-caption" id="agVCaption">
+      <small id="agVSeries"></small>
+      <h3 id="agVTitle"></h3>
+      <p id="agVDesc"></p>
+    </div>
+    <div class="ag-v-thumbs" id="agVThumbs" aria-label="Slideshow thumbnails"></div>
+  </div>
+  <div class="ag-v-hint"><span><i class="bi bi-arrow-left-right"></i> Navigate</span><span><i class="bi bi-pause"></i> Space play/pause</span><span><i class="bi bi-escape"></i> Esc close</span></div>
+</div>
+
+<section id="mountain-film">
+  <div class="container">
+    <div class="text-center reveal mb-5">
+      <div class="section-tag">THE ALPINE FILM ROOM</div>
+      <h2 class="section-title">Mountains in <span class="gradient-text">Motion</span></h2>
+      <p class="section-subtitle film-subtitle">Short cinematic films of snow peaks, mountain rivers and alpine lakes. Pick a clip from the playlist below.</p>
+      <div class="glow-line mx-auto"></div>
+    </div>
+
+    <div class="film-layout reveal">
+      <div class="film-screen">
+        <div class="film-bar-top">
+          <span class="film-live"><i></i>NOW SHOWING</span>
+          <span id="filmTopTitle">01 / HIGH VALLEY</span>
+        </div>
+        <div class="film-frame" id="filmFrame">
+          <video id="filmPlayer" playsinline muted preload="none" poster="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600&q=85"></video>
+          <button type="button" class="film-big-play" id="filmBigPlay" aria-label="Play film"><i class="bi bi-play-fill"></i></button>
+          <div class="film-fallback">This film could not load right now. Check your connection or pick another clip.</div>
+        </div>
+        <div class="film-progress"><span id="filmProgress"></span></div>
+        <div class="film-bar-bottom">
+          <span id="filmTime">00:00 / 00:00</span>
+          <div class="film-controls">
+            <button type="button" class="film-ctrl" id="filmPlayToggle" aria-label="Play or pause"><i class="bi bi-play-fill"></i></button>
+            <button type="button" class="film-ctrl" id="filmMuteToggle" aria-label="Sound on or off"><i class="bi bi-volume-mute-fill"></i></button>
+            <button type="button" class="film-ctrl" id="filmNextBtn" aria-label="Next film"><i class="bi bi-skip-forward-fill"></i></button>
+            <button type="button" class="film-ctrl" id="filmFullBtn" aria-label="Full screen"><i class="bi bi-arrows-fullscreen"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="film-info">
+        <div class="film-index">NOW PLAYING <strong id="filmIndex">01 / 04</strong></div>
+        <h3 id="filmTitle">The High <span>Valley</span></h3>
+        <p id="filmDesc">A sweeping aerial journey above a remote high-altitude village, framed by snow-capped peaks under clear mountain light.</p>
+        <ul class="film-facts">
+          <li><i class="bi bi-geo-alt"></i><div><b>SCENE</b><span id="filmScene">Snow-capped range</span></div></li>
+          <li><i class="bi bi-camera-reels"></i><div><b>CAMERA</b><span id="filmCamera">Aerial drone</span></div></li>
+          <li><i class="bi bi-badge-hd"></i><div><b>QUALITY</b><span>Full HD • 1920 × 1080</span></div></li>
+        </ul>
+        <a class="film-link" href="#gallery">VIEW PHOTO GALLERY <i class="bi bi-arrow-up-right"></i></a>
+      </aside>
+    </div>
+
+    <div class="film-playlist reveal" id="filmPlaylist">
+      <button type="button" class="film-thumb active" data-film="0"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Snow-capped mountain range"><div><small>01 • AERIAL</small><strong>The High Valley</strong></div></button>
+      <button type="button" class="film-thumb" data-film="1"><img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=600&q=80" alt="River valley between mountains"><div><small>02 • RIVERS</small><strong>River of the Peaks</strong></div></button>
+      <button type="button" class="film-thumb" data-film="2"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80" alt="Lake below mountains"><div><small>03 • LAKES</small><strong>Autumn Alpine Lake</strong></div></button>
+      <button type="button" class="film-thumb" data-film="3"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="Snowy mountain slopes"><div><small>04 • SNOW</small><strong>Snowfield Descent</strong></div></button>
+    </div>
+    <p class="film-note">Video footage from Pexels. Clips start muted; tap the speaker button for sound.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-5">
+    <div class="footer-logo mb-3"><i class="bi bi-mountain text-info"></i> ALPINE <span class="text-blue">ASCENTS.</span></div>
+    <p class="footer-text">Discover the world of mountaineering through education, mountain history, exploration and environmental awareness. Explore responsibly. Learn continuously. Respect nature.</p>
+    <div class="mt-4">
+     <a href="../index.html" class="social-link magnetic-item" aria-label="Home"><i class="bi bi-house"></i></a>
+     <a href="gallery.html" class="social-link magnetic-item" aria-label="Gallery"><i class="bi bi-images"></i></a>
+     <a href="news.html" class="social-link magnetic-item" aria-label="News"><i class="bi bi-newspaper"></i></a>
+     <a href="contact.html" class="social-link magnetic-item" aria-label="Contact"><i class="bi bi-envelope"></i></a>
+    </div>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">EXPLORE</h5>
+    <a href="../index.html" class="footer-link">Home</a>
+    <a href="about.html" class="footer-link">About</a>
+    <a href="guide.html" class="footer-link">Field Guide</a>
+    <a href="safety.html" class="footer-link">Safety</a>
+    <a href="records.html" class="footer-link">Records</a>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">FIELD DESK</h5>
+    <a href="clubs.html" class="footer-link">Clubs</a>
+    <a href="gallery.html" class="footer-link">Gallery</a>
+    <a href="news.html" class="footer-link">News</a>
+    <a href="weather.html" class="footer-link">Weather</a>
+    <a href="tools.html" class="footer-link">Tools</a>
+   </div>
+   <div class="col-lg-3">
+    <h5 class="footer-heading">OUR MISSION</h5>
+    <p class="footer-text">Education first. Preparation always. Protect the mountains for the people and wildlife who call them home.</p>
+    <a href="contact.html" class="btn btn-main magnetic-item mt-2">CONTACT US <i class="bi bi-arrow-right ms-2"></i></a>
+   </div>
+  </div>
+  <hr class="border-secondary mt-5">
+  <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+   <p class="footer-text mb-0">© <span class="current-year">2026</span> Alpine Ascents. All rights reserved.</p>
+   <p class="footer-text mb-0">EDUCATIONAL MOUNTAIN EXPLORATION · <a class="footer-link" href="about.html">ABOUT THIS PROJECT</a></p>
+  </div>
+ </div>
+</footer>
+
+<div class="ticker">
+ <div class="ticker-track">
+  <span id="tickerText">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>EXPLORE RESPONSIBLY • PROTECT MOUNTAINS</span>
+  <span id="tickerText2">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>DISCOVER NATURE • RESPECT THE ENVIRONMENT</span>
+ </div>
+</div>
+
+<!-- ===== FLOATING MOUNTAIN ASSISTANT ===== -->
+<div class="aa-assistant" id="aaAssistantWidget" data-assistant>
+ <div class="aa-assistant-panel" id="aaAssistantPanel" data-aa-panel role="dialog" aria-label="Mountain assistant" aria-hidden="true">
+  <div class="aa-assistant-glow" aria-hidden="true"></div>
+  <div class="aa-assistant-head">
+   <div class="d-flex align-items-center gap-2">
+    <span class="aa-assistant-orb"><i class="bi bi-robot"></i><span class="aa-assistant-online" data-aa-mode-dot></span></span>
+    <div>
+     <strong class="d-block">Mountain Assistant</strong>
+     <small class="aa-assistant-mode" data-aa-mode>AI READY · ASK ME</small>
+    </div>
+   </div>
+   <button type="button" class="aa-assistant-close" data-aa-close aria-label="Close assistant"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="aa-assistant-log" data-aa-log aria-live="polite" aria-relevant="additions text">
+   <div class="assistant-msg bot"><p>Hi! Ask me about mountains, safety, destinations or where to start.</p></div>
+  </div>
+  <div class="aa-assistant-suggest">
+   <span class="aa-assistant-label"><i class="bi bi-lightning-charge"></i> TRY ASKING</span>
+   <div class="assistant-suggestions aa-assistant-chips">
+    <button type="button" class="assistant-chip" data-ai-question="What should I pack for a first trek?"><i class="bi bi-bag"></i> What should I pack?</button>
+    <button type="button" class="assistant-chip" data-ai-question="Which mountain is best for beginners?"><i class="bi bi-mountain"></i> Beginner peaks</button>
+    <button type="button" class="assistant-chip" data-ai-question="Tell me about Everest"><i class="bi bi-flag"></i> About Everest</button>
+    <button type="button" class="assistant-chip" data-ai-question="How do I travel responsibly?"><i class="bi bi-globe2"></i> Responsible travel</button>
+   </div>
+  </div>
+  <form class="assistant-input-row aa-assistant-input" data-aa-form>
+   <input type="text" class="form-control" data-aa-input maxlength="240" autocomplete="off" placeholder="Ask a mountain question..." aria-label="Ask the mountain assistant">
+   <button type="button" class="btn btn-main" data-aa-send aria-label="Send" title="Send"><i class="bi bi-send"></i></button>
+   <button type="button" class="btn-outline" data-aa-mic aria-label="Speak your question" title="Speak your question"><i class="bi bi-mic"></i></button>
+   <button type="button" class="btn-outline" data-aa-speak aria-label="Read the last answer" title="Read the last answer"><i class="bi bi-volume-up"></i></button>
+   <button type="button" class="btn-outline" data-aa-reset aria-label="Reset chat" title="Reset chat"><i class="bi bi-arrow-counterclockwise"></i></button>
+  </form>
+  <div class="aa-assistant-foot">
+   <p class="aa-assistant-status" data-aa-status aria-live="polite">Educational assistant only — not professional, medical or safety advice.</p>
+   <span class="aa-assistant-hint"><kbd>↵</kbd> SEND</span>
+  </div>
+ </div>
+ <button type="button" class="aa-assistant-fab" data-aa-toggle aria-label="Open mountain assistant" aria-expanded="false" aria-controls="aaAssistantPanel">
+  <i class="bi bi-robot aa-fab-open"></i><i class="bi bi-x-lg aa-fab-close"></i>
+  <span class="aa-assistant-fab-label aa-fab-label-open">ASK AI</span><span class="aa-assistant-fab-label aa-fab-label-close">CLOSE</span>
+ </button>
+ <span class="aa-assistant-tip" aria-hidden="true">Your mountain desk · ask me anything</span>
+</div>
+
+<a href="../index.html" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/assistant.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/gallery.js"></script>
+</body>
+</html>

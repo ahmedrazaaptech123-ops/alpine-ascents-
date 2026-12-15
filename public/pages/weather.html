@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061421">
+<title>Weather Dashboard | Alpine Ascents</title>
+<meta name="description" content="Live mountain weather dashboard with location search, geolocation, current conditions and a 7-day forecast powered by Open-Meteo.">
+<meta name="author" content="Alpine Ascents">
+<link rel="canonical" href="https://alpine-ascents-project.netlify.app/pages/weather.html">
+<meta property="og:url" content="https://alpine-ascents-project.netlify.app/pages/weather.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alpine Ascents">
+<meta property="og:title" content="Weather Dashboard | Alpine Ascents">
+<meta property="og:description" content="Live mountain weather dashboard with location search, geolocation, current conditions and a 7-day forecast powered by Open-Meteo.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="../css/components.css" rel="stylesheet">
+<link href="../css/animations.css" rel="stylesheet">
+<link href="../css/responsive.css" rel="stylesheet">
+
+</head>
+
+<body data-page="weather" class="page-weather">
+<a class="skip-link" href="#mainContent">Skip to main content</a>
+
+<!-- ===== PREMIUM QUICK ACCESS SIDEBAR ===== -->
+<button id="premiumSideToggle" class="aa-side-toggle" type="button" aria-label="Open quick navigation" aria-expanded="false">
+ <svg class="aa-ring" viewBox="0 0 60 60" aria-hidden="true"><circle class="aa-ring-bg" cx="30" cy="30" r="27"/><circle class="aa-ring-fg" id="aaRing" cx="30" cy="30" r="27"/></svg>
+ <span class="aa-burger" aria-hidden="true"><i></i><i></i><i></i></span>
+ <span class="aa-toggle-label">EXPLORE</span>
+</button>
+<div id="premiumSideBackdrop" class="aa-side-backdrop"></div>
+<aside id="premiumQuickSidebar" class="aa-side" aria-hidden="true" aria-label="Quick navigation">
+ <div class="aa-side-glow" aria-hidden="true"></div>
+ <div class="aa-side-head">
+  <div class="aa-logo"><span>AA</span></div>
+  <div class="aa-head-tx"><small>ALPINE ASCENTS</small><h3>Explore Portal</h3></div>
+  <button id="premiumSideClose" class="aa-side-close" type="button" aria-label="Close navigation"><i class="bi bi-x-lg"></i></button>
+ </div>
+ <div class="aa-now">
+  <div class="aa-now-top"><span><i class="bi bi-broadcast"></i> YOU ARE HERE</span><b id="aaNowPct">0%</b></div>
+  <strong id="aaNowName">Weather</strong>
+  <div class="aa-now-bar"><span id="aaNowBar"></span></div>
+ </div>
+ <nav class="aa-side-nav">
+  <div class="aa-group">MAIN EXPERIENCE</div>
+  <a href="../index.html" data-page="home" style="--i:0"><span class="aa-n">01</span><span class="aa-ic"><i class="bi bi-house"></i></span><span class="aa-t">Home</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="about.html" data-page="about" style="--i:1"><span class="aa-n">02</span><span class="aa-ic"><i class="bi bi-info-circle"></i></span><span class="aa-t">About</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="guide.html" data-page="guide" style="--i:2"><span class="aa-n">03</span><span class="aa-ic"><i class="bi bi-journal-richtext"></i></span><span class="aa-t">Guide</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="safety.html" data-page="safety" style="--i:3"><span class="aa-n">04</span><span class="aa-ic"><i class="bi bi-shield-check"></i></span><span class="aa-t">Safety</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="records.html" data-page="records" style="--i:4"><span class="aa-n">05</span><span class="aa-ic"><i class="bi bi-trophy"></i></span><span class="aa-t">Records</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="clubs.html" data-page="clubs" style="--i:5"><span class="aa-n">06</span><span class="aa-ic"><i class="bi bi-people"></i></span><span class="aa-t">Clubs</span><i class="bi bi-arrow-right aa-go"></i></a>
+  <div class="aa-group">FIELD DESK</div>
+  <a href="gallery.html" data-page="gallery" style="--i:6"><span class="aa-n">07</span><span class="aa-ic"><i class="bi bi-images"></i></span><span class="aa-t">Gallery</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="news.html" data-page="news" style="--i:7"><span class="aa-n">08</span><span class="aa-ic"><i class="bi bi-newspaper"></i></span><span class="aa-t">News</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="weather.html" data-page="weather" style="--i:8" class="is-current" aria-current="page"><span class="aa-n">09</span><span class="aa-ic"><i class="bi bi-cloud-sun"></i></span><span class="aa-t">Weather</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="tools.html" data-page="tools" style="--i:9"><span class="aa-n">10</span><span class="aa-ic"><i class="bi bi-compass"></i></span><span class="aa-t">Tools</span><i class="bi bi-arrow-right aa-go"></i></a>
+   <a href="contact.html" data-page="contact" style="--i:10"><span class="aa-n">11</span><span class="aa-ic"><i class="bi bi-envelope"></i></span><span class="aa-t">Contact</span><i class="bi bi-arrow-right aa-go"></i></a>
+ </nav>
+ <div class="aa-side-actions">
+  <button type="button" id="aaSideSlideshow"><i class="bi bi-play-circle"></i> Slideshow</button>
+  <button type="button" id="aaSideTop"><i class="bi bi-arrow-up-circle"></i> Back to Top</button>
+ </div>
+ <div class="aa-side-foot"><i class="bi bi-compass"></i><span>EXPLORE WITH RESPECT</span></div>
+</aside>
+
+<!-- TOP NEON SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- ===== CINEMATIC PRELOADER ===== -->
+<div id="preloader">
+ <div class="loader-content">
+  <svg class="loader-svg" viewBox="0 0 220 110" aria-hidden="true">
+   <path class="ridge-path" d="M10 95 L58 38 L88 68 L132 16 L176 62 L195 45 L212 95" />
+   <path class="ridge-sub" d="M42 95 L88 55 L118 76 L152 44 L192 95" />
+  </svg>
+  <div class="loader-name">ALPINE ASCENTS</div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+  <div class="loader-bar"><span id="loaderBarFill"></span></div>
+  <small class="text-secondary" style="letter-spacing:2px;font-size:10px;">INITIALIZING SUMMIT TELEMETRY</small>
+ </div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+ <div class="container">
+  <a class="navbar-brand" href="../index.html">
+   <i class="bi bi-mountain"></i>
+   ALPINE <span class="text-blue">ASCENTS.</span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+   <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="mainNav">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+    <li class="nav-item"><a class="nav-link" href="guide.html">GUIDE</a></li>
+    <li class="nav-item"><a class="nav-link" href="safety.html">SAFETY</a></li>
+    <li class="nav-item"><a class="nav-link" href="records.html">RECORDS</a></li>
+    <li class="nav-item"><a class="nav-link" href="clubs.html">CLUBS</a></li>
+    <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+    <li class="nav-item"><a class="nav-link active" href="weather.html" aria-current="page">WEATHER</a></li>
+    <li class="nav-item"><a class="nav-link" href="tools.html">TOOLS</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+   </ul>
+  </div>
+ </div>
+</nav>
+<div class="portal-strip"><div class="container d-flex flex-wrap justify-content-between gap-2"><span><i class="portal-dot"></i> ALPINE ASCENTS · EXPEDITION PORTAL</span><span><i class="bi bi-clock-history me-1"></i><span id="portalClock">LOCAL TIME INITIALIZING</span></span><span><i class="bi bi-globe2 me-1"></i><span id="portalLocation">GLOBAL MOUNTAIN EXPLORER</span></span></div></div>
+
+<main id="mainContent">
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=85')">
+ <div class="container">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+   <a href="../index.html">HOME</a><span>/</span><span>Weather</span>
+  </nav>
+  <div class="page-kicker">WEATHER DASHBOARD</div>
+  <h1 class="page-title">Read the Sky <em>Before You Go.</em></h1>
+  <p class="page-lead">Search any mountain or place, use your location, and view a live 7-day forecast with hourly detail. Powered by Open-Meteo — always confirm with official local forecasts before travel.</p>
+  <div class="hero-chips">
+   <span class="hero-chip"><i class="bi bi-search"></i>LOCATION SEARCH</span>
+   <span class="hero-chip"><i class="bi bi-geo-alt"></i>MY LOCATION</span>
+   <span class="hero-chip"><i class="bi bi-calendar-week"></i>7-DAY FORECAST</span>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section">
+ <div class="container">
+  <div class="section-head reveal">
+   <span class="aa-eyebrow"><i class="bi bi-cloud-sun"></i> LIVE PEAK WEATHER</span>
+   <h2 class="section-title">Current Conditions, <span class="gradient-text">Any Mountain.</span></h2>
+   <p class="section-subtitle">Search for a peak, city or base camp. Data is provided by Open-Meteo and is for educational planning only.</p>
+  </div>
+
+  <div class="weather-dashboard reveal">
+   <div class="weather-search-bar">
+    <form id="weatherSearchForm" class="weather-search-form" role="search">
+     <div class="weather-search-input-wrap">
+      <i class="bi bi-search"></i>
+      <input type="text" id="weatherSearchInput" class="weather-search-input" aria-label="Search a mountain or place" enterkeyhint="search" placeholder="Search a mountain or place (e.g. K2, Chamonix, Skardu)..." autocomplete="off">
+     </div>
+     <button type="submit" class="btn btn-main">SEARCH <i class="bi bi-arrow-right ms-1"></i></button>
+     <button type="button" class="btn-outline" id="weatherGeoBtn"><i class="bi bi-geo-alt"></i> MY LOCATION</button>
+    </form>
+    <div class="weather-status" id="weatherStatus"><i class="bi bi-info-circle"></i> Search a location or use your current position to load the forecast.</div>
+   </div>
+
+   <div class="weather-current" id="weatherDashboard">
+    <div class="weather-current-main">
+     <div class="weather-place">
+      <span class="weather-live-badge"><span class="live-dot"></span> LIVE FORECAST</span>
+      <h3 id="weatherPlaceName">Mount Everest</h3>
+      <p id="weatherPlaceRegion">Nepal • Himalaya • 8,848.86 m</p>
+     </div>
+     <div class="weather-temp-row">
+      <div class="weather-temp-big"><span id="weatherTemperature">--</span><sup>°C</sup></div>
+      <div class="weather-condition">
+       <i class="bi bi-cloud-sun" id="weatherIcon"></i>
+       <strong id="weatherCondition">Search for a location</strong>
+       <span id="weatherFeels">Feels like --°C</span>
+      </div>
+     </div>
+    </div>
+    <div class="weather-metrics">
+     <div class="weather-metric"><i class="bi bi-wind"></i><small>WIND</small><strong id="weatherWind">--</strong></div>
+     <div class="weather-metric"><i class="bi bi-droplet-half"></i><small>HUMIDITY</small><strong id="weatherHumidity">--</strong></div>
+     <div class="weather-metric"><i class="bi bi-cloud-rain"></i><small>PRECIPITATION</small><strong id="weatherRain">--</strong></div>
+     <div class="weather-metric"><i class="bi bi-clouds"></i><small>CLOUD COVER</small><strong id="weatherCloud">--</strong></div>
+    </div>
+   </div>
+
+   <div class="weather-panels">
+    <div class="weather-panel">
+     <div class="weather-panel-head"><h4><i class="bi bi-graph-up"></i> Next 24 Hours</h4><span>Temperature trend</span></div>
+     <div class="weather-chart-wrap">
+      <svg id="weatherChart" class="weather-chart" viewBox="0 0 600 180" preserveAspectRatio="none" aria-label="24 hour temperature chart"></svg>
+     </div>
+     <div id="weatherHourly" class="weather-hourly"></div>
+    </div>
+    <div class="weather-panel">
+     <div class="weather-panel-head"><h4><i class="bi bi-calendar-week"></i> 7-Day Forecast</h4><span>Daily outlook</span></div>
+     <div id="weatherDaily" class="weather-daily"></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="aa-inline-note mt-4 reveal">
+   <i class="bi bi-exclamation-triangle"></i>
+   <span><strong>Mountain weather changes fast.</strong> Forecast models cannot capture every local effect of elevation, wind, terrain and storms. Always check official local mountain forecasts and warnings before you travel.</span>
+  </div>
+ </div>
+</section>
+
+<section class="aa-section aa-tint">
+ <div class="container">
+  <div class="aa-cta reveal">
+   <span class="aa-eyebrow"><i class="bi bi-compass"></i> PLAN THE NEXT STEP</span>
+   <h2>Good Weather Is a Decision, Not Luck.</h2>
+   <p>Use the forecast alongside the safety guidelines and field tools to make conservative, well-informed plans.</p>
+   <div class="d-flex flex-wrap justify-content-center gap-3">
+    <a href="safety.html" class="btn btn-main magnetic-item">SAFETY GUIDELINES <i class="bi bi-arrow-right ms-2"></i></a>
+    <a href="tools.html" class="btn-outline magnetic-item"><i class="bi bi-sliders"></i> FIELD TOOLS</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="row g-5">
+   <div class="col-lg-5">
+    <div class="footer-logo mb-3"><i class="bi bi-mountain text-info"></i> ALPINE <span class="text-blue">ASCENTS.</span></div>
+    <p class="footer-text">Discover the world of mountaineering through education, mountain history, exploration and environmental awareness. Explore responsibly. Learn continuously. Respect nature.</p>
+    <div class="mt-4">
+     <a href="../index.html" class="social-link magnetic-item" aria-label="Home"><i class="bi bi-house"></i></a>
+     <a href="gallery.html" class="social-link magnetic-item" aria-label="Gallery"><i class="bi bi-images"></i></a>
+     <a href="news.html" class="social-link magnetic-item" aria-label="News"><i class="bi bi-newspaper"></i></a>
+     <a href="contact.html" class="social-link magnetic-item" aria-label="Contact"><i class="bi bi-envelope"></i></a>
+    </div>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">EXPLORE</h5>
+    <a href="../index.html" class="footer-link">Home</a>
+    <a href="about.html" class="footer-link">About</a>
+    <a href="guide.html" class="footer-link">Field Guide</a>
+    <a href="safety.html" class="footer-link">Safety</a>
+    <a href="records.html" class="footer-link">Records</a>
+   </div>
+   <div class="col-6 col-lg-2">
+    <h5 class="footer-heading">FIELD DESK</h5>
+    <a href="clubs.html" class="footer-link">Clubs</a>
+    <a href="gallery.html" class="footer-link">Gallery</a>
+    <a href="news.html" class="footer-link">News</a>
+    <a href="weather.html" class="footer-link">Weather</a>
+    <a href="tools.html" class="footer-link">Tools</a>
+   </div>
+   <div class="col-lg-3">
+    <h5 class="footer-heading">OUR MISSION</h5>
+    <p class="footer-text">Education first. Preparation always. Protect the mountains for the people and wildlife who call them home.</p>
+    <a href="contact.html" class="btn btn-main magnetic-item mt-2">CONTACT US <i class="bi bi-arrow-right ms-2"></i></a>
+   </div>
+  </div>
+  <hr class="border-secondary mt-5">
+  <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+   <p class="footer-text mb-0">© <span class="current-year">2026</span> Alpine Ascents. All rights reserved.</p>
+   <p class="footer-text mb-0">EDUCATIONAL MOUNTAIN EXPLORATION · <a class="footer-link" href="about.html">ABOUT THIS PROJECT</a></p>
+  </div>
+ </div>
+</footer>
+
+<div class="ticker">
+ <div class="ticker-track">
+  <span id="tickerText">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>EXPLORE RESPONSIBLY • PROTECT MOUNTAINS</span>
+  <span id="tickerText2">ALPINE ASCENTS • MOUNTAIN EXPLORATION</span>
+  <span>DISCOVER NATURE • RESPECT THE ENVIRONMENT</span>
+ </div>
+</div>
+
+<!-- ===== FLOATING MOUNTAIN ASSISTANT ===== -->
+<div class="aa-assistant" id="aaAssistantWidget" data-assistant>
+ <div class="aa-assistant-panel" id="aaAssistantPanel" data-aa-panel role="dialog" aria-label="Mountain assistant" aria-hidden="true">
+  <div class="aa-assistant-glow" aria-hidden="true"></div>
+  <div class="aa-assistant-head">
+   <div class="d-flex align-items-center gap-2">
+    <span class="aa-assistant-orb"><i class="bi bi-robot"></i><span class="aa-assistant-online" data-aa-mode-dot></span></span>
+    <div>
+     <strong class="d-block">Mountain Assistant</strong>
+     <small class="aa-assistant-mode" data-aa-mode>AI READY · ASK ME</small>
+    </div>
+   </div>
+   <button type="button" class="aa-assistant-close" data-aa-close aria-label="Close assistant"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="aa-assistant-log" data-aa-log aria-live="polite" aria-relevant="additions text">
+   <div class="assistant-msg bot"><p>Hi! Ask me about mountains, safety, destinations or where to start.</p></div>
+  </div>
+  <div class="aa-assistant-suggest">
+   <span class="aa-assistant-label"><i class="bi bi-lightning-charge"></i> TRY ASKING</span>
+   <div class="assistant-suggestions aa-assistant-chips">
+    <button type="button" class="assistant-chip" data-ai-question="What should I pack for a first trek?"><i class="bi bi-bag"></i> What should I pack?</button>
+    <button type="button" class="assistant-chip" data-ai-question="Which mountain is best for beginners?"><i class="bi bi-mountain"></i> Beginner peaks</button>
+    <button type="button" class="assistant-chip" data-ai-question="Tell me about Everest"><i class="bi bi-flag"></i> About Everest</button>
+    <button type="button" class="assistant-chip" data-ai-question="How do I travel responsibly?"><i class="bi bi-globe2"></i> Responsible travel</button>
+   </div>
+  </div>
+  <form class="assistant-input-row aa-assistant-input" data-aa-form>
+   <input type="text" class="form-control" data-aa-input maxlength="240" autocomplete="off" placeholder="Ask a mountain question..." aria-label="Ask the mountain assistant">
+   <button type="button" class="btn btn-main" data-aa-send aria-label="Send" title="Send"><i class="bi bi-send"></i></button>
+   <button type="button" class="btn-outline" data-aa-mic aria-label="Speak your question" title="Speak your question"><i class="bi bi-mic"></i></button>
+   <button type="button" class="btn-outline" data-aa-speak aria-label="Read the last answer" title="Read the last answer"><i class="bi bi-volume-up"></i></button>
+   <button type="button" class="btn-outline" data-aa-reset aria-label="Reset chat" title="Reset chat"><i class="bi bi-arrow-counterclockwise"></i></button>
+  </form>
+  <div class="aa-assistant-foot">
+   <p class="aa-assistant-status" data-aa-status aria-live="polite">Educational assistant only — not professional, medical or safety advice.</p>
+   <span class="aa-assistant-hint"><kbd>↵</kbd> SEND</span>
+  </div>
+ </div>
+ <button type="button" class="aa-assistant-fab" data-aa-toggle aria-label="Open mountain assistant" aria-expanded="false" aria-controls="aaAssistantPanel">
+  <i class="bi bi-robot aa-fab-open"></i><i class="bi bi-x-lg aa-fab-close"></i>
+  <span class="aa-assistant-fab-label aa-fab-label-open">ASK AI</span><span class="aa-assistant-fab-label aa-fab-label-close">CLOSE</span>
+ </button>
+ <span class="aa-assistant-tip" aria-hidden="true">Your mountain desk · ask me anything</span>
+</div>
+
+<a href="../index.html" class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/assistant.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/weather.js"></script>
+</body>
+</html>
